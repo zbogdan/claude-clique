@@ -1,0 +1,281 @@
+file,set,family,omega,cl2_seconds,cl2_nodes,clisat_deg_seconds,clisat_deg_nodes,clisat_col_seconds,clisat_col_nodes,momc_seconds,momc_nodes,incmc2_seconds,incmc2_nodes,kclique_seq_seconds,kclique_seq_nodes
+aim-50-2-0-unsat-1.clq,evaluation,CSP and SAT encodings,96,5.564,5307,10217.163,94520457,0.206,290,2.330,5689,1.510,5689,6.930,653284
+aim-50-2-0-unsat-4.clq,evaluation,CSP and SAT encodings,94,10.869,13425,1232.612,10902370,0.183,222,2276.150,46886035,,,8.572,1249572
+aim-100-1-6-unsat-1.clq,held-out,CSP and SAT encodings,156,,,,,1179.867,892376,182.320,1073478,212.470,1073478,,
+aim-100-1-6-unsat-3.clq,held-out,CSP and SAT encodings,151,81.487,636816,,,23.907,44714,,,,,,
+aim-100-2-0-unsat-2.clq,held-out,CSP and SAT encodings,191,6.472,1773,,,1.285,1328,14.240,19514,10.100,19514,,
+aim-100-2-0-unsat-3.clq,evaluation,CSP and SAT encodings,192,4.088,1,,,47.375,54269,,,,,,
+composed-25-01-25-6.clq,evaluation,CSP and SAT encodings,31,2.655,33,12259.653,488731373,0.054,5,0.210,795,0.090,795,0.109,118
+composed-25-01-40-6.clq,held-out,CSP and SAT encodings,31,2.655,33,,,0.055,6,0.210,795,0.100,795,0.111,200
+composed-75-01-02-0.clq,evaluation,CSP and SAT encodings,82,2.424,0,,,0.080,1,1.660,4153,0.740,4153,0.654,217
+ehi-85-297-00.clq,evaluation,CSP and SAT encodings,296,8.977,40,,,23.762,9440,149.380,51695,128.910,51695,18.298,139015
+ehi-85-297-12.clq,held-out,CSP and SAT encodings,296,50.161,123503,,,4.952,1311,149.180,51210,129.170,51210,1210.770,15994790
+ehi-85-297-44.clq,held-out,CSP and SAT encodings,296,6.160,0,,,5.068,870,138.470,48836,118.740,48836,2747.910,40216284
+ehi-85-297-60.clq,evaluation,CSP and SAT encodings,296,5.225,0,,,6.921,1244,263.780,305355,281.250,305350,15.451,109082
+ehi-85-297-68.clq,evaluation,CSP and SAT encodings,296,6.259,6,,,6.133,2352,227.120,196188,230.950,196188,1375.510,15097635
+ehi-85-297-76.clq,held-out,CSP and SAT encodings,296,5.219,0,,,3.934,380,167.430,62771,150.970,62771,6.060,18073
+ehi-90-315-00.clq,evaluation,CSP and SAT encodings,314,6.734,0,,,3.343,707,219.680,121031,208.310,121031,91.024,983966
+ehi-90-315-24.clq,evaluation,CSP and SAT encodings,314,5.613,0,,,150.673,53860,,,,,1840.560,17529376
+ehi-90-315-32.clq,evaluation,CSP and SAT encodings,314,6.486,0,,,59.470,15927,192.160,51942,167.640,51942,2277.930,21521613
+ehi-90-315-40.clq,evaluation,CSP and SAT encodings,314,10.179,34,,,12.533,6226,277.390,195849,276.560,195849,9.575,40876
+ehi-90-315-60.clq,evaluation,CSP and SAT encodings,314,5.501,0,,,7.322,935,178.640,75446,162.390,75446,8.110,27808
+ehi-90-315-76.clq,held-out,CSP and SAT encodings,314,50.741,100459,,,53.027,18810,209.870,93470,194.270,93470,70.783,544402
+ehi-90-315-84.clq,held-out,CSP and SAT encodings,314,8.059,1,,,13.114,1947,186.040,54403,162.260,54403,,
+geometric-50-20-d4-75-52.clq,evaluation,CSP and SAT encodings,49,116.917,477584,,,4.721,6791,14.830,22963,10.760,22963,,
+qcp-15-120-13_X2.clq,evaluation,CSP and SAT encodings,224,9.165,1504,,,10.034,2446,,,,,14795.400,1199810637
+qcp-20-187-14_X2.clq,held-out,CSP and SAT encodings,399,126.872,60268,,,,,,,,,,
+rand-2-23-23-253-131-0.clq,evaluation,CSP and SAT encodings,22,4.984,96524,2805.327,71768338,4.750,15235,11.140,56038,10.020,56038,4.034,1599699
+rand-2-24-24-276-139-4.clq,evaluation,CSP and SAT encodings,23,9.007,203764,10336.559,256711914,11.450,37751,26.240,114518,24.690,114518,8.243,3187889
+rand-2-25-25-300-147-0.clq,evaluation,CSP and SAT encodings,24,20.047,440447,,,25.375,73663,61.890,293368,60.240,293368,21.042,8063745
+rand-2-26-26-325-155-0.clq,held-out,CSP and SAT encodings,25,57.877,1072953,,,69.495,171140,163.130,766720,161.490,766720,54.924,20489668
+rand-2-26-26-325-155-6.clq,held-out,CSP and SAT encodings,25,59.331,1092468,,,70.027,172532,167.800,789039,170.110,789039,50.071,18402638
+rand-2-27-27-351-163-8.clq,held-out,CSP and SAT encodings,26,128.204,2440317,,,193.162,445123,391.020,1593730,388.340,1593730,112.472,39123354
+rand-2-30-15-306-230-49.clq,evaluation,CSP and SAT encodings,29,2.257,8183,2059.135,50074047,0.169,197,0.880,1410,0.400,1410,2.662,725107
+rand-2-40-8-753-010-04.clq,evaluation,CSP and SAT encodings,39,2.084,12045,6301.243,140021340,0.734,501,0.840,3188,0.730,3188,2.470,699832
+rand-2-40-11-414-020-28.clq,held-out,CSP and SAT encodings,39,5.715,33080,,,0.944,828,1.930,5366,1.600,5366,5.998,1470153
+rand-2-40-16-250-035-68.clq,evaluation,CSP and SAT encodings,39,11.230,55179,,,0.729,775,2.600,3126,1.400,3126,8.077,1323883
+rand-2-40-19-443-230-09.clq,evaluation,CSP and SAT encodings,39,108.126,574501,,,14.424,14369,29.180,31521,28.160,31521,47.459,8232119
+rand-2-40-25-180-050-64.clq,held-out,CSP and SAT encodings,39,233.470,8944474,,,0.590,872,7.950,2609,2.460,2609,284.204,38822422
+rand-2-40-40-135-065-76.clq,held-out,CSP and SAT encodings,39,,,,,5.672,6233,40.520,13092,17.000,13092,809.836,70617408
+vc-exact_016.gr.clqc,evaluation,CSP and SAT encodings,25,832.602,189672877,2407.291,149690983,1137.851,38770225,1707.300,260916239,7817.400,1825263215,1467.390,1694444199
+vc-exact_033.gr.clqc,evaluation,CSP and SAT encodings,1685,0.727,0,1209.084,1454472,14.462,6705,,,,,,
+vc-exact_034.gr.clqc,held-out,CSP and SAT encodings,530,8.852,3061,2.021,5774,5.045,5255,18.630,141700,25.290,141700,,
+vc-exact_039.gr.clqc,evaluation,CSP and SAT encodings,2595,1.738,0,,,750.685,19725,,,,,,
+vc-exact_041.gr.clqc,evaluation,CSP and SAT encodings,61,2.130,60070,0.513,6711,1.840,25443,0.540,19809,0.710,26208,625.263,134222551
+vc-exact_043.gr.clqc,evaluation,CSP and SAT encodings,61,10.038,253825,2.026,33282,3.193,41308,1.660,58995,3.890,146651,245.084,53100196
+vc-exact_046.gr.clqc,evaluation,CSP and SAT encodings,63,2.550,92883,1.310,20282,5.521,52773,0.760,26589,1.320,46490,575.524,117592426
+vc-exact_050.gr.clqc,evaluation,CSP and SAT encodings,60,3.227,128407,1.139,17341,5.237,75278,0.960,33492,1.390,48558,514.441,112159147
+vc-exact_051.gr.clqc,evaluation,CSP and SAT encodings,60,2.251,66874,0.499,6380,1.478,19594,0.480,16933,0.590,20709,599.852,134875504
+vc-exact_054.gr.clqc,evaluation,CSP and SAT encodings,63,2.210,65207,0.477,5914,2.108,26806,0.560,19136,0.750,25844,661.528,137479357
+vc-exact_060.gr.clqc,evaluation,CSP and SAT encodings,59,2.183,65992,0.495,6497,1.847,25989,0.530,18834,0.700,24616,352.251,79267486
+vc-exact_062.gr.clqc,evaluation,CSP and SAT encodings,58,2.118,63804,0.503,6389,5.515,80915,0.750,27538,1.080,41385,250.152,55519926
+vc-exact_067.gr.clqc,evaluation,CSP and SAT encodings,57,2.699,108353,0.882,11677,4.719,63997,0.900,31326,1.230,43012,252.219,57030659
+vc-exact_081.gr.clqc,evaluation,CSP and SAT encodings,58,3.366,141955,1.161,16636,5.884,82768,1.210,40909,1.630,56021,462.432,105396844
+vc-exact_083.gr.clqc,evaluation,CSP and SAT encodings,56,8.539,335256,2.376,36205,14.966,219460,2.230,81280,2.920,111329,727.703,172076957
+vc-exact_091.gr.clqc,evaluation,CSP and SAT encodings,55,15.013,398655,3.999,66237,11.758,180566,2.730,102021,4.150,162661,797.492,189914377
+vc-exact_094.gr.clqc,evaluation,CSP and SAT encodings,2120,,,,,2906.871,75605,,,,,,
+vc-exact_131.gr.clqc,held-out,CSP and SAT encodings,1060,542.802,97063,530.881,65701,109.279,22403,259.950,565102,372.110,565102,,
+vc-exact_142.gr.clqc,evaluation,CSP and SAT encodings,1060,100.129,17416,78.032,32646,73.971,24123,255.550,564411,365.050,564411,,
+vc-exact_168.gr.clqc,held-out,CSP and SAT encodings,1060,935.643,158209,830.604,48025,105.679,20299,262.840,564768,374.420,564768,,
+vc-exact_175.clq,held-out,CSP and SAT encodings,1241,133.649,19751,,,278.458,43669,,,,,,
+vc-exact_177.clq,held-out,CSP and SAT encodings,1802,,,,,7188.438,71201,,,,,,
+vc-exact_189.clq,held-out,CSP and SAT encodings,>=2589,,,,,,,,,,,,
+vc-exact_191.clq,held-out,CSP and SAT encodings,1613,807.988,70391,,,3311.176,71258,,,,,,
+1dc.64-c.clq,held-out,"symmetric graphs, codes, designs",10,2.067,5,0.050,1,0.050,1,0.000,116,0.000,116,0.007,119
+1dc.128-c.clq,held-out,"symmetric graphs, codes, designs",16,2.163,611,0.053,86,0.053,78,0.030,389,0.020,389,0.025,2075
+1dc.1024-c.clq,held-out,"symmetric graphs, codes, designs",>=94,,,,,,,,,,,,
+1et.128-c.clq,held-out,"symmetric graphs, codes, designs",28,0.002,0,0.052,159,0.057,289,0.090,21745,2.360,459340,0.041,7618
+1et.256-c.clq,held-out,"symmetric graphs, codes, designs",50,0.427,0,349.935,36912539,,,3645.150,470719856,,,,
+1et.1024-c.clq,held-out,"symmetric graphs, codes, designs",>=171,,,,,,,,,,,,
+1tc.256-c.clq,held-out,"symmetric graphs, codes, designs",63,2.140,0,0.057,175,0.390,8886,0.070,3370,0.260,15459,1.068,259721
+1tc.512-c.clq,held-out,"symmetric graphs, codes, designs",110,456.042,30275002,,,,,,,,,,
+1tc.1024-c.clq,held-out,"symmetric graphs, codes, designs",>=196,,,,,,,,,,,,
+1zc.256-c.clq,held-out,"symmetric graphs, codes, designs",36,1.202,17991,79.427,2731126,74.655,1307695,112.630,6572422,363.800,34562661,280.755,79116316
+1zc.512-c.clq,held-out,"symmetric graphs, codes, designs",>=62,,,,,,,,,,,,
+2dc.256-c.clq,held-out,"symmetric graphs, codes, designs",7,2.384,117,0.052,5,0.056,38,0.020,277,0.020,277,0.095,530
+2dc.1024-c.clq,evaluation,"symmetric graphs, codes, designs",16,30.424,2345518,25.046,360591,4702.497,65501643,552.730,39966243,996.200,119278370,92.267,20737065
+2dc.2048-c.clq,evaluation,"symmetric graphs, codes, designs",>=24,,,,,,,,,,,,
+brick-5x5x5.clq,held-out,"symmetric graphs, codes, designs",14,0.568,2676,5.050,323932,6.716,311794,4.620,783274,5.030,783274,0.334,298349
+brick-5x5x6.clq,held-out,"symmetric graphs, codes, designs",18,0.025,0,30.392,1387619,27.901,884762,11.680,1018294,12.320,1018248,0.116,120
+brick-5x5x7.clq,held-out,"symmetric graphs, codes, designs",20,21.860,1552879,1462.494,77266858,9355.885,340511773,6516.050,746513176,7040.370,835823078,176.968,168749672
+brick-5x6x6.clq,held-out,"symmetric graphs, codes, designs",22,0.037,0,1692.304,62489475,401.500,5266231,60.430,4069895,62.880,4069895,0.352,88245
+brick-5x6x7.clq,held-out,"symmetric graphs, codes, designs",25,0.101,0,,,,,,,,,0.585,166624
+brick-5x7x7.clq,held-out,"symmetric graphs, codes, designs",29,1.153,0,,,,,,,,,0.443,787
+brick-6x6x7.clq,held-out,"symmetric graphs, codes, designs",31,1.166,0,,,0.068,0,3.240,1143,0.560,1143,,
+brick-6x7x7.clq,held-out,"symmetric graphs, codes, designs",36,1.334,0,,,,,,,,,66.986,24455768
+brick-42.clq,held-out,"symmetric graphs, codes, designs",>=41,,,,,,,,,,,,
+hamming6-4.clq,held-out,"symmetric graphs, codes, designs",4,2.059,3,0.050,13,0.051,13,0.000,72,0.000,74,0.006,91
+hamming10-4.clq,held-out,"symmetric graphs, codes, designs",>=40,,,,,,,,,,,,
+johnson8-2-4.clq,held-out,"symmetric graphs, codes, designs",4,2.037,3,0.050,1,0.050,1,0.000,34,0.010,34,0.002,25
+johnson32-2-4.clq,held-out,"symmetric graphs, codes, designs",16,905.209,1423288069,,,,,,,,,,
+johnson-7-4-3.clq,held-out,"symmetric graphs, codes, designs",7,2.049,0,0.050,1,0.050,2,0.000,56,0.000,56,0.003,32
+johnson-9-6-5.clq,held-out,"symmetric graphs, codes, designs",3,2.062,0,0.050,1,0.051,1,0.000,87,0.000,87,0.009,23
+johnson-10-4-3.clq,held-out,"symmetric graphs, codes, designs",30,0.361,1644,4.516,146274,2.510,59500,4.030,297139,10.450,1144600,4.461,1541496
+johnson-11-3-3.clq,held-out,"symmetric graphs, codes, designs",17,0.245,14756,36.849,2431438,27.237,1377529,21.240,3368600,21.760,3455027,26.282,27183544
+johnson-11-4-3.clq,held-out,"symmetric graphs, codes, designs",>=35,,,,,,,,,,,,
+johnson-11-5-3.clq,held-out,"symmetric graphs, codes, designs",66,342.117,20284381,,,,,,,,,,
+johnson-12-4-3.clq,held-out,"symmetric graphs, codes, designs",>=51,,,,,,,,,,,,
+johnson-12-5-3.clq,held-out,"symmetric graphs, codes, designs",>=80,,,,,,,,,,,,
+johnson-12-6-3.clq,held-out,"symmetric graphs, codes, designs",>=132,,,,,,,,,,,,
+johnson-13-4-3.clq,held-out,"symmetric graphs, codes, designs",>=63,,,,,,,,,,,,
+johnson-13-5-3.clq,held-out,"symmetric graphs, codes, designs",>=123,,,,,,,,,,,,
+johnson-13-6-3.clq,held-out,"symmetric graphs, codes, designs",>=160,,,,,,,,,,,,
+johnson-14-6-3.clq,held-out,"symmetric graphs, codes, designs",>=249,,,,,,,,,,,,
+keller4.clq,held-out,"symmetric graphs, codes, designs",11,2.310,145,0.060,382,0.057,191,0.070,1785,0.050,1785,0.037,5048
+keller5.clq,evaluation,"symmetric graphs, codes, designs",27,6.117,20653,,,28.301,222737,206.480,9903293,208.720,10102851,35.986,7687527
+keller6.clq,held-out,"symmetric graphs, codes, designs",>=59,,,,,,,,,,,,
+latin_square_10.clq,evaluation,"symmetric graphs, codes, designs",90,2.129,261,,,2.686,12177,,,,,109.786,7248600
+MANN_a9.clq,held-out,"symmetric graphs, codes, designs",16,2.060,0,0.050,3,0.050,3,0.000,165,0.000,165,0.004,151
+MANN_a27.clq,evaluation,"symmetric graphs, codes, designs",126,3.638,86,0.138,858,0.136,856,0.130,9322,0.250,11991,2034.110,136277662
+MANN_a45.clq,evaluation,"symmetric graphs, codes, designs",345,11.603,8956,9.948,19986,10.245,20627,9.450,84311,13.450,84311,,
+MANN_a81.clq,evaluation,"symmetric graphs, codes, designs",1100,3235.481,5114313,,,,,,,,,,
+matr-del-8.clq,evaluation,"symmetric graphs, codes, designs",30,1.033,20306,0.463,12780,0.370,6120,2.860,281879,2.940,281788,17.005,5666433
+matr-del-9.clq,evaluation,"symmetric graphs, codes, designs",>=52,,,,,,,,,,,,
+monoton-7.clq,evaluation,"symmetric graphs, codes, designs",19,2.093,71134,7.270,235071,0.571,12382,2.800,425801,2.760,442240,9.544,4586954
+monoton-8.clq,evaluation,"symmetric graphs, codes, designs",23,32.969,3607386,1607.106,46277342,185.638,3880274,438.060,53926607,690.700,103418853,568.611,197146713
+monoton-9.clq,evaluation,"symmetric graphs, codes, designs",>=28,,,,,,,,,,,,
+evil2-N170-p98-pal17x10.clq,held-out,EVIL,30,5613.770,1833940093,313.839,32036495,4747.091,469461573,6146.430,1789839409,,,,
+evil2-N187-p98-pal17x11.clq,held-out,EVIL,33,,,4416.771,429083573,,,,,,,,
+evil2-N192-p98-chv12x16.clq,held-out,EVIL,32,3071.263,1422575420,14.268,1137686,368.324,43168872,4943.590,1477376661,,,,
+evil2-N200-p98-s3m25x8.clq,held-out,EVIL,32,485.755,149247404,12.067,861999,59.639,3207265,300.170,66310945,1857.910,501567412,10612.100,11646442504
+evil2-N204-p98-pal17x12.clq,held-out,EVIL,36,,,7130.511,562295880,,,,,,,,
+evil2-N209-p98-myc11x19.clq,held-out,EVIL,38,1996.983,502108071,35.717,2548928,2469.272,189125858,4856.870,1079320663,,,,
+evil2-N216-p98-chv12x18.clq,held-out,EVIL,36,,,486.065,38113437,84.558,5253277,,,,,,
+evil2-N221-p98-pal17x13.clq,held-out,EVIL,>=39,,,,,,,,,,,,
+evil2-N225-p98-s3m25x9.clq,held-out,EVIL,36,,,531.152,35275173,627.442,27826113,,,,,,
+evil2-N231-p98-myc11x21.clq,held-out,EVIL,42,,,1946.701,150552577,,,,,,,,
+evil2-N240-p98-chv12x20.clq,held-out,EVIL,40,,,471.438,32625105,,,,,,,,
+evil2-N250-p98-s3m25x10.clq,held-out,EVIL,40,,,2793.662,162397069,5214.373,252290362,,,,,,
+evil2-N253-p98-myc11x23.clq,held-out,EVIL,46,,,12339.452,838130030,,,,,,,,
+evil2-N264-p98-chv12x22.clq,held-out,EVIL,>=44,,,,,,,,,,,,
+evil2-N275-p98-myc11x25.clq,held-out,EVIL,>=50,,,,,,,,,,,,
+evil2-N275-p98-s3m25x11.clq,held-out,EVIL,>=44,,,,,,,,,,,,
+evil-N120-p98-chv12x10.clq,held-out,EVIL,20,0.109,0,0.078,2782,0.057,536,1.160,392909,286.470,337159301,1425.890,3449928797
+evil-N121-p98-myc11x11.clq,held-out,EVIL,22,0.001,0,0.096,4675,0.094,4370,1.320,572074,161.900,138960323,192.559,346522307
+evil-N125-p98-s3m25x5.clq,held-out,EVIL,20,0.109,0,0.179,13728,0.093,2871,1.360,606278,3.610,2011044,14.727,22486647
+evil-N138-p98-myc23x6.clq,evaluation,EVIL,12,0.154,0,0.716,82781,0.130,10268,2.400,983869,59.180,51584890,16.841,40124784
+evil-N150-p98-s3m25x6.clq,evaluation,EVIL,24,0.168,0,1.455,121391,1.030,56987,37.700,14694476,82.130,34179235,245.656,284673512
+evil-N154-p98-myc11x14.clq,evaluation,EVIL,28,0.214,0,1.266,109508,0.427,34070,55.610,17433736,1600.880,792575384,11728.100,20281098737
+evil-N180-p98-chv12x15.clq,evaluation,EVIL,30,0.284,0,24.136,2156387,13.722,1289551,5051.880,1583396447,,,,
+evil-N184-p98-myc23x8.clq,evaluation,EVIL,16,0.294,0,20.552,2195219,2.343,295722,177.180,54927849,,,512.157,891870707
+evil-N187-p98-myc11x17.clq,held-out,EVIL,34,0.303,0,22.002,1838267,596.844,76893178,4878.270,1373271756,,,,
+evil-N200-p98-s3m25x8.clq,evaluation,EVIL,32,0.275,0,112.817,8425011,19.370,930064,3347.630,977243285,13595.930,4023058909,,
+evil-N220-p98-myc11x20.clq,held-out,EVIL,40,0.389,0,924.880,78774365,2312.742,194106611,,,,,,
+evil-N230-p98-myc23x10.clq,evaluation,EVIL,20,0.474,0,1432.531,145397825,75.497,10175147,,,,,,
+evil-N240-p98-chv12x20.clq,held-out,EVIL,40,0.467,0,14263.252,1160983608,14868.252,1257813973,,,,,,
+evil-N250-p98-s3m25x10.clq,held-out,EVIL,40,0.428,0,14414.652,893359445,4885.293,197407000,,,,,,
+evil-N253-p98-myc11x23.clq,held-out,EVIL,46,0.502,0,,,,,,,,,,
+evil-N330-p98-myc11x30.clq,evaluation,EVIL,60,0.804,0,,,,,,,,,,
+evil-N345-p98-myc23x15.clq,evaluation,EVIL,30,0.920,0,,,,,,,,,,
+evil-N360-p98-chv12x30.clq,evaluation,EVIL,60,0.925,0,,,,,,,,,,
+evil-N375-p98-s3m25x15.clq,evaluation,EVIL,60,0.871,0,,,,,,,,,,
+evil-N440-p98-myc11x40.clq,evaluation,EVIL,80,1.185,0,,,,,,,,,,
+evil-N460-p98-myc23x20.clq,evaluation,EVIL,40,1.140,0,,,,,,,,,,
+evil-N480-p98-chv12x40.clq,evaluation,EVIL,80,1.183,0,,,,,,,,,,
+evil-N500-p98-s3m25x20.clq,evaluation,EVIL,80,1.297,0,,,,,,,,,,
+evil-N550-p98-myc11x50.clq,evaluation,EVIL,100,2.467,0,,,,,,,,,,
+evil-N575-p98-myc23x25.clq,evaluation,EVIL,50,1.198,0,,,,,,,,,,
+evil-N625-p98-s3m25x25.clq,evaluation,EVIL,100,1.653,0,,,,,,,,,,
+evil-N660-p98-myc11x60.clq,evaluation,EVIL,120,7.357,0,,,,,,,,,,
+evil-N690-p98-myc23x30.clq,evaluation,EVIL,60,1.421,0,,,,,,,,,,
+evil-N720-p98-chv12x60.clq,evaluation,EVIL,120,1.867,0,,,,,,,,,,
+evil-N750-p98-s3m25x30.clq,evaluation,EVIL,120,10.346,0,,,,,,,,,,
+1-FullIns_3.col-3c4-col.clq,held-out,colouring encodings,25,2.203,39,0.051,7,0.051,8,0.000,483,0.010,483,0.035,330
+1-FullIns_4.col-4c4-col.clq,held-out,colouring encodings,89,155.741,4120980,169.370,3302820,,,27.920,446187,169.370,4516503,,
+1-FullIns_5.col-5c4-col.clqx.clq,held-out,colouring encodings,63,25.888,61189,,,,,,,,,,
+1-Insertions_4.col-4c4-col.clq,held-out,colouring encodings,66,157.987,15296529,1442.765,28060155,,,169.370,5597564,2656.280,121646831,,
+1-Insertions_4.col-4c4-col.clqx.clq,held-out,colouring encodings,34,426.076,102304333,232.936,12354262,20.237,93606,8.390,33407,8.100,33407,589.740,622293234
+1-Insertions_5.col-5c4-col.clqx.clq,held-out,colouring encodings,>=124,,,,,,,,,,,,
+2-FullIns_5.col-6c4-col.clqx.clq,held-out,colouring encodings,>=199,,,,,,,,,,,,
+3-FullIns_3.col-5c4-col.clq,held-out,colouring encodings,74,1.313,0,841.563,29508686,711.201,7174453,0.780,30722,,,,
+3-FullIns_4.col-6c4-col.clqx.clq,held-out,colouring encodings,50,3.925,78304,6128.144,358156110,2540.104,53932482,1.030,1700,0.320,1700,,
+3-Insertions_3.col-3c4-col.clq,held-out,colouring encodings,54,9.459,814233,0.437,13625,6.139,17014,0.170,4444,0.410,29042,2.976,1841682
+3-Insertions_4.col-4c4-col.clqx.clq,held-out,colouring encodings,>=217,,,,,,,,,,,,
+4-FullIns_3.col-6c4-col.clq,held-out,colouring encodings,107,0.323,0,693.342,9665381,,,0.370,6321,0.270,6321,,
+4-FullIns_4.col-7c4-col.clqx.clq,held-out,colouring encodings,89,,,,,2325.274,37642606,285.350,12460008,337.350,12460004,,
+4-Insertions_3.col-3c4-col.clq,held-out,colouring encodings,77,5.679,56938,77.297,2713356,1015.504,1932131,3212.590,211360385,4887.820,222998661,2917.390,2099238350
+4-Insertions_4.col-4c4-col.clqx.clq,held-out,colouring encodings,>=381,,,,,,,,,,,,
+5-FullIns_3.col-7c4-col.clq,held-out,colouring encodings,146,2.634,0,31.819,204167,,,3.790,29854,,,,
+5-FullIns_4.col-8c4-col.clqx.clq,held-out,colouring encodings,130,,,,,,,2379.250,13084177,2729.420,13084177,,
+games120.col-8c4-col.clq,held-out,colouring encodings,112,,,,,0.167,39,,,,,3.089,116
+games120.col-8c4-col.clqx.clq,held-out,colouring encodings,110,2.460,0,,,0.078,0,2.910,6933,1.260,6933,0.938,219
+huck.col-10c4-col.clq,held-out,colouring encodings,63,4.871,38272,,,0.099,0,,,,,1.729,63
+jean.col-9c4-col.clq,held-out,colouring encodings,74,0.983,0,,,0.102,1,,,,,,
+keller3.clq-4c1-col.clq,held-out,colouring encodings,32,0.444,0,224.934,9365936,133.954,3463133,82.770,7449257,104.520,10167060,498.845,210541282
+keller3.clq-4c3-col.clq,held-out,colouring encodings,36,49.088,4401777,811.251,25950630,38.973,543921,867.280,86017857,458.360,90114344,545.233,151206721
+keller4.clq-4c1-col.clq,held-out,colouring encodings,57,10.472,131255,,,293.124,2515776,,,,,,
+keller4.clq-4c3-col.clq,held-out,colouring encodings,61,623.401,23085922,,,566.346,3277049,,,,,,
+keller4.clq-5c1-col.clq,held-out,colouring encodings,71,1529.560,65219527,,,,,,,,,,
+keller4.clq-5c3-col.clq,held-out,colouring encodings,>=76,,,,,,,,,,,,
+keller4.clq-6c1-col.clq,held-out,colouring encodings,>=83,,,,,,,,,,,,
+keller4.clq-6c3-col.clq,held-out,colouring encodings,>=88,,,,,,,,,,,,
+mug88_1.col-3c4-col.clq,held-out,colouring encodings,84,18.638,959657,8.173,181694,0.966,2292,27.630,1271271,73.860,3281751,1330.600,1497176492
+myciel5.col-5c4-col.clq,held-out,colouring encodings,47,4.728,71456,5.456,99165,0.975,793,1.200,55150,3.280,181790,2.605,914643
+myciel6.col-4c1-col.clq,held-out,colouring encodings,89,152.419,6973082,216.656,886706,11.146,19156,12.770,347589,14.230,347439,8603.190,1009912134
+myciel6.col-4c3-col.clq,held-out,colouring encodings,93,3249.226,104503685,1265.844,8457869,14.385,11558,63.520,521249,61.530,521137,,
+myciel6.col-6c4-col.clq,held-out,colouring encodings,>=96,,,,,,,,,,,,
+myciel6.col-6c4-col.clqx.clq,held-out,colouring encodings,51,,,,,540.226,15428798,296.220,9774711,306.040,9774574,2064.250,945748406
+myciel7.col-3c1-col.clq,held-out,colouring encodings,167,21.571,111103,16.691,42222,5.482,8849,13.620,217650,14.240,215386,,
+myciel7.col-3c3-col.clq,held-out,colouring encodings,170,558.014,4052774,130.137,352491,21.770,23371,55.220,290580,45.180,290422,,
+myciel7.col-4c1-col.clq,held-out,colouring encodings,179,12629.873,123643278,,,1598.485,704699,6490.360,107244675,8261.390,108659489,,
+myciel7.col-4c3-col.clq,held-out,colouring encodings,183,,,,,11586.828,4953518,7954.250,74355724,9468.420,74350796,,
+myciel7.col-5c1-col.clq,held-out,colouring encodings,>=185,,,,,,,,,,,,
+myciel7.col-5c3-col.clq,held-out,colouring encodings,>=189,,,,,,,,,,,,
+myciel7.col-6c4-col.clq,held-out,colouring encodings,>=190,,,,,,,,,,,,
+queen8_8.col-8c4-col.clq,held-out,colouring encodings,54,19.132,678148,,,0.920,6722,,,,,409.350,97354478
+queen8_8.col-8c4-col.clqx.clq,held-out,colouring encodings,54,18.565,678148,,,0.311,2800,8.620,447693,9.370,447642,3166.660,803808960
+queen9_9.col-9c4-col.clqx.clq,held-out,colouring encodings,>=69,,,,,,,,,,,,
+C250.9.clq,evaluation,"G(n,p)",44,218.031,21146053,183.458,3426675,1519.163,28864192,155.170,6651338,211.590,10013118,5799.050,1746639911
+C500.9.clq,held-out,"G(n,p)",>=57,,,,,,,,,,,,
+C1000.9.clq,held-out,"G(n,p)",>=68,,,,,,,,,,,,
+C2000.5.clq,held-out,"G(n,p)",>=16,,,,,,,,,,,,
+C2000.9.clq,held-out,"G(n,p)",>=76,,,,,,,,,,,,
+C4000.5.clq,held-out,"G(n,p)",>=18,,,,,,,,,,,,
+dsjc500.5.clq,held-out,"G(n,p)",13,3.382,394652,1.599,33517,3.290,54163,2.730,280126,3.010,440557,2.205,1213293
+dsjc500.9.clq,held-out,"G(n,p)",>=56,,,,,,,,,,,,
+dsjc1000.1.clq,held-out,"G(n,p)",6,2.441,1301,0.065,17,1.122,73,0.300,1192,0.290,1617,0.827,6535
+dsjc1000.5.clq,evaluation,"G(n,p)",15,84.009,30698690,152.764,3020025,201.414,3547453,146.080,17044418,166.680,26830521,149.597,74462310
+dsjc1000.9.clq,held-out,"G(n,p)",>=67,,,,,,,,,,,,
+rand-n200-p0.9.clq,evaluation,"G(n,p)",44,3.492,194625,1.794,30427,5.800,106272,1.480,65449,1.990,94549,143.708,43182871
+rand-n300-p0.7.clq,evaluation,"G(n,p)",20,3.643,610074,3.136,83597,10.247,303555,7.440,930275,7.480,929449,12.593,7549460
+rand-n300-p0.8.clq,evaluation,"G(n,p)",28,69.836,10999390,68.557,1676058,253.766,6186538,56.150,4019316,68.590,6005035,453.625,206819119
+rand-n300-p0.9.clq,evaluation,"G(n,p)",48,2342.495,191025237,1929.653,30563652,,,1992.740,77802478,2777.250,117470810,,
+rand-n500-p0.5.clq,evaluation,"G(n,p)",13,3.352,374514,1.499,30886,3.171,49870,2.510,269819,2.770,425831,1.975,1132297
+rand-n500-p0.6.clq,evaluation,"G(n,p)",17,12.534,3220459,14.847,372977,25.186,556693,14.720,1630969,16.890,2500832,25.369,14875064
+rand-n500-p0.7.clq,evaluation,"G(n,p)",23,243.097,58080692,420.398,9896547,788.267,17099210,515.970,56007507,527.720,56137834,798.231,377551637
+rand-n500-p0.8.clq,evaluation,"G(n,p)",>=32,,,,,,,,,,,,
+rand-n800-p0.3.clq,evaluation,"G(n,p)",9,2.960,86863,0.316,5200,2.117,7475,0.450,57734,0.440,65225,0.798,156029
+rand-n800-p0.4.clq,evaluation,"G(n,p)",12,4.698,481024,2.534,48117,4.741,44179,2.640,492669,3.010,793318,3.347,1523923
+rand-n800-p0.5.clq,evaluation,"G(n,p)",14,30.672,8273537,35.578,878401,48.863,984008,45.610,4625898,50.330,7144947,36.823,21281289
+rand-n800-p0.6.clq,evaluation,"G(n,p)",19,385.542,116155983,659.436,13037874,1026.071,18803894,679.760,57535468,744.530,85607575,826.325,398518926
+rand-n800-p0.7.clq,evaluation,"G(n,p)",>=25,,,,,,,,,,,,
+rand-n900-p0.3.clq,evaluation,"G(n,p)",9,3.886,135790,0.585,13678,2.683,15198,0.750,94159,0.770,117575,1.116,287107
+rand-n900-p0.4.clq,evaluation,"G(n,p)",12,5.514,896087,3.564,55766,7.683,85570,3.320,643205,3.870,1017288,5.181,2473241
+rand-n900-p0.5.clq,evaluation,"G(n,p)",15,47.313,16188130,75.099,1699427,116.367,2275752,65.830,6877899,73.630,10711329,103.804,57005025
+rand-n900-p0.6.clq,evaluation,"G(n,p)",19,1224.636,387056338,2826.080,60604608,3668.070,69966164,2432.830,231400978,2743.800,348475551,3529.960,1614767651
+rand-n1000-p0.2.clq,evaluation,"G(n,p)",7,3.070,31967,0.163,810,1.867,765,0.370,35495,0.380,53477,0.922,43611
+rand-n1000-p0.3.clq,evaluation,"G(n,p)",10,4.030,173116,0.723,14944,3.201,22245,0.770,108504,0.780,124402,1.551,429216
+rand-n1000-p0.4.clq,evaluation,"G(n,p)",12,7.571,1726471,7.407,101423,11.778,133642,7.710,1391314,9.020,2220756,8.312,4084674
+rand-n1000-p0.5.clq,evaluation,"G(n,p)",15,80.856,29381599,151.307,3037530,190.530,3246924,137.940,16039215,157.370,25241334,141.499,73166699
+rand-n1000-p0.6.clq,evaluation,"G(n,p)",19,3289.539,1042349213,6295.094,121256257,9489.095,174467718,6434.340,575501734,7297.090,868204823,6805.820,3366154955
+sanr200_0.9.clq,evaluation,"G(n,p)",42,3.433,206581,1.703,31100,11.730,201797,1.560,74274,2.090,107425,78.941,24707471
+sanr400_0.7.clq,evaluation,"G(n,p)",21,50.344,11531267,59.966,1591246,140.145,3581469,59.390,5521006,68.640,8377629,128.470,69375281
+brock400_1.clq,evaluation,planted and generalised random,27,115.016,20004228,204.583,4794621,341.947,7154032,133.880,10467557,147.010,14507963,486.514,212103073
+brock400_2.clq,held-out,planted and generalised random,29,109.929,19994535,114.603,2576363,261.148,5533138,110.270,8525578,107.270,11127264,826.128,358891727
+brock400_3.clq,held-out,planted and generalised random,31,72.667,12802077,86.513,1996428,193.353,4111234,79.070,8352532,80.310,8346091,390.262,165262343
+brock400_4.clq,evaluation,planted and generalised random,33,26.430,2968369,109.580,2680509,22.400,304448,21.750,2379142,22.160,2372432,359.722,141560485
+brock800_1.clq,held-out,planted and generalised random,23,2731.987,760522245,5404.007,107381649,7168.892,135834298,2126.980,235081644,2148.400,235154583,9024.890,3962264425
+brock800_2.clq,held-out,planted and generalised random,24,1554.361,383399407,6510.666,132569939,4338.881,65552739,2148.800,223276028,2179.060,223198667,7129.320,2879971727
+brock800_3.clq,evaluation,planted and generalised random,25,866.629,187811127,2782.176,49645316,3202.359,51497719,880.390,108139420,889.130,107959817,8028.570,3360787343
+brock800_4.clq,evaluation,planted and generalised random,26,674.452,135104167,3910.346,77220339,3498.336,61656502,1482.230,175244766,1508.130,175988987,10692.100,4611926863
+p_hat300-3.clq,evaluation,planted and generalised random,36,1.243,23499,0.227,2582,27.491,547622,0.360,9295,0.410,14050,53.255,18866432
+p_hat500-2.clq,evaluation,planted and generalised random,36,1.962,5387,0.100,308,15.729,244468,0.500,4091,0.530,7833,23.655,7170089
+p_hat500-3.clq,evaluation,planted and generalised random,50,13.262,807259,9.634,76816,,,11.210,372525,16.500,704309,13067.400,2948532144
+p_hat700-1.clq,held-out,planted and generalised random,11,2.214,18824,0.094,553,1.304,1090,0.190,10791,0.200,20842,0.531,51371
+p_hat700-2.clq,evaluation,planted and generalised random,44,3.393,37003,0.402,2630,672.647,8619573,1.620,16317,1.820,34961,420.863,94379443
+p_hat700-3.clq,evaluation,planted and generalised random,62,156.472,7823266,109.637,652241,,,120.310,2682073,177.620,4946555,,
+p_hat1000-1.clq,evaluation,planted and generalised random,10,3.533,76118,0.360,4933,2.497,11826,0.620,66275,0.640,86002,1.289,264719
+p_hat1000-2.clq,evaluation,planted and generalised random,46,25.142,1638436,18.301,133734,,,23.170,749624,31.370,1388534,,
+p_hat1000-3.clq,evaluation,planted and generalised random,>=68,,,,,,,,,,,,
+p_hat1500-1.clq,evaluation,planted and generalised random,12,4.934,460108,3.347,75460,8.465,63936,4.180,498354,4.460,810561,5.804,1956590
+p_hat1500-2.clq,evaluation,planted and generalised random,65,964.636,42116091,747.744,3587028,,,677.730,14972866,999.290,26154148,,
+p_hat1500-3.clq,evaluation,planted and generalised random,>=94,,,,,,,,,,,,
+san400_0.7_3.clq,held-out,planted and generalised random,22,3.096,151,0.054,0,0.063,0,0.610,1157,0.280,1157,0.159,1477
+san1000.clq,evaluation,planted and generalised random,15,1.690,0,0.221,1835,0.472,16,3.350,17663,3.340,54728,1.031,47226
+vc-old_017.clq,held-out,PACE,34,88.982,16318121,106.201,5066173,77.521,2074637,54.040,4738789,56.090,4738789,175.372,119314578
+vc-old_019.clq,held-out,PACE,36,302.804,65102827,447.407,21420303,308.411,10040628,306.440,26298239,1454.340,182098584,508.510,446729878
+vc-old_027.clq,held-out,PACE,63,0.560,1,6670.521,169401234,6059.111,98460845,2947.730,110566295,,,1660.140,1128893143
+vc-old_033.clq,held-out,PACE,28,0.007,0,70.151,4086969,19.694,426220,0.010,666,0.010,666,0.025,28
+vc-old_035.clq,held-out,PACE,36,0.011,0,,,,,,,,,0.040,44
+vc-old_051.clq,held-out,PACE,64,2055.278,232340653,1767.371,47888485,2005.041,26765160,775.250,34447457,9348.800,573011576,,
+vc-old_053.clq,held-out,PACE,55,323.577,40723093,192.699,5976403,369.684,7938817,132.620,6339881,1081.660,87511820,2090.710,1024263540
+vc-old_055.clq,held-out,PACE,>=71,,,,,,,,,,,,
+vc-old_057.clq,held-out,PACE,64,353.257,50093368,491.179,13365990,351.511,4799515,157.060,6512984,1778.150,101182006,3332.950,1134987995
+vc-old_059.clq,held-out,PACE,55,112.907,10432934,272.935,8933202,106.271,1545483,104.150,5520009,1084.490,85778195,172.868,120598148
+vc-old_061.clq,held-out,PACE,72,0.650,1,5826.901,135618244,3049.462,34390535,2874.260,114407019,,,2890.790,1711790009
+vc-old_187.clq,held-out,PACE,1636,0.311,0,3.783,6541,3.842,3480,,,,,,
+vc-old_193.clq,held-out,PACE,762,0.065,0,0.284,763,0.224,1,53.560,291458,52.900,292427,,
+vc-old_197.clq,held-out,PACE,895,0.091,0,0.326,27,0.327,1,96.510,401899,103.300,403752,,
+vc-exact_007.clq,held-out,real networks,4397,2.106,0,,,,,,,,,,
+vc-exact_011.clq,held-out,real networks,4896,2.651,0,55.359,9790,,,,,,,,
+vc-exact_038.gr.clqc,evaluation,real networks,181,7.499,62193,1.043,5374,,,14.560,77947,728.230,4150074,,

@@ -1,0 +1,14 @@
+# binaries built by make
+/cl2
+/cl2-dbg
+/tests/brute
+/tests/gen
+/tools/bhl/bhl
+/evil2/evil2
+# nauty, fetched and built by ext/get-nauty.sh
+/ext/dl/
+/ext/nauty/
+/instances/translator/asc2bin
+/instances/translator/bin2asc
+/instances/translator/showpreamble
+__pycache__/
