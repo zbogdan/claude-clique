@@ -46,25 +46,26 @@ v 4 7 35 51 ...                  the clique, 1-based; verified against the input
 r OPTIMUM 27 23.4 1234567        machine-readable: status, size, seconds, search-tree nodes
 ```
 
-All 114 options are documented in [`OPTIONS.md`](OPTIONS.md). Every technique of the solver can be switched off
+All 114 options are documented in [`doc/OPTIONS.md`](doc/OPTIONS.md). Every technique of the solver can be switched off
 with one of them (for example `--sym 0`: no symmetry pruning), so its effect can be measured on any graph.
 
 ## Contents of the repository
 
 | path | content |
 |---|---|
-| `*.cpp`, `cl2.h`, `bits.h`, `Makefile`, `ext/` | the solver |
-| `OPTIONS.md` | all command-line options |
+| `src/` | the solver: all of its code, written by the AI (`Makefile` at the top level) |
+| `ext/` | `get-nauty.sh`: fetches and builds nauty, the only external code |
+| `doc/cl2-technical-report.pdf` | the technical report |
+| `doc/JOURNAL.md` | the development journal: every prompt of the author, verbatim, and every decision, up to the freeze |
+| `doc/OPTIONS.md` | all command-line options |
 | `tests/` | brute-force reference solver, graph generator, differential harness, mutation tests, record of the final testing |
 | `tests/graphs.zip` | the 1000 small test graphs of the final testing with their clique numbers (`omega.txt`) |
 | `tests/check_solver.py` | checks **any** maximum clique program on a set of graphs (see below) |
 | `instances/` | the 280 instances of the test suite, one zip per family, with unpacking and verification (`instances/README.md`) |
-| `INSTANCES.md` | catalogue of the test suite: set, family, origin, clique number of every instance |
-| `results.csv` | every instance × every solver: best time and search-tree size |
+| `instances/INSTANCES.md` | catalogue of the test suite: set, family, origin, clique number of every instance |
+| `instances/results.csv` | every instance × every solver: best time and search-tree size |
 | `tools/bhl/` | screen for the "BHOSLIB property" (an instance whose clique a greedy colouring in input order already proves) |
-| `evil2/` | the author's EVIL 2.0 generator of hard instances, with its input graphs |
-| `JOURNAL.md` | the development journal: every prompt of the author, verbatim, and every decision, up to the freeze |
-| `doc/` | the technical report (PDF) |
+| `tools/evil3/` | the author's EVIL 3.0 generator of hard instances, with its input graphs |
 
 Further data and scripts of the study (every measurement run, the scripts that made the report's tables, the
 development versions) are available from the author on request.
@@ -85,6 +86,6 @@ compared with the brute-force solver in 174 option configurations, with the proo
 ## Licences
 
 The source code is licensed under the [Apache License 2.0](LICENSE); the documentation (the technical report and the
-Markdown files) and `results.csv` under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `evil2/` is under
+Markdown files) and `instances/results.csv` under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `tools/evil3/` is under
 the Academic Free License 3.0, the DIMACS translator in `instances/translator/` is the original code of T. Badics
-(1993) with two fixes, and the instances come from the collections named in `INSTANCES.md`. See [`NOTICE`](NOTICE).
+(1993) with two fixes, and the instances come from the collections named in `instances/INSTANCES.md`. See [`NOTICE`](NOTICE).

@@ -7,7 +7,7 @@ out=$1; jobs=${2:-12}
 src=$(cd "$(dirname "$0")/.." && pwd)
 mut() {   # name file old new
   d=$out/$1; mkdir -p $d || exit 1
-  cp $src/*.cpp $src/*.h $d/ && cp -r $src/tests $d/tests
+  cp $src/src/*.cpp $src/src/*.h $d/ && cp -r $src/tests $d/tests
   python3 -I - "$d/$2" "$3" "$4" <<'PY' || { echo "mutant $1: PATTERN NOT FOUND"; return; }
 import sys
 p, a, b = sys.argv[1:4]

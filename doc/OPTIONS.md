@@ -1,7 +1,7 @@
 # cl2 command-line options
 
 This file documents every command-line option of **cl2** (Claude Clique) as frozen at tag `ph4-final`: 114 options.
-The technical report (`doc/cl2-technical-report.pdf`) describes the methods and their measurements; this file is the
+The technical report (`cl2-technical-report.pdf`, in this directory) describes the methods and their measurements; this file is the
 reference for the switches that turn them on, off or tune them.
 
 Usage: `cl2 [options] graph.clq` (DIMACS, ASCII or binary). Output: comment lines `c ...`, and a result line

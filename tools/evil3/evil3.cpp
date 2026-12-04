@@ -3,7 +3,7 @@
 // (EVIL) Extremely-hard and Versatile Instance
 // Library for Clique Search Benchmarks
 //
-// version: 2.0
+// version: 3.0
 // by: Bogdan Zavalnij
 //
 // Academic Free License 3.0
@@ -295,13 +295,13 @@ int main(int argc, char **argv){
 
   comment = comment + "c\nc (EVIL) Extremely-hard and Versatile Instance\n" +
     "c Library for Clique Search Benchmarks\nc\n" +
-    "c version: 2.0\n" +
+    "c version: 3.0\n" +
     "c by: Bogdan Zavalnij\nc\n" +
     "c Academic Free License 3.0\nc\n";
   comment_pbm = comment_pbm + "#\n# (EVIL) Extremely-hard" +
     " and Versatile Instance\n" +
     "# Library for Clique Search Benchmarks\n#\n" +
-    "# version: 2.0\n" +
+    "# version: 3.0\n" +
     "# by: Bogdan Zavalnij\n#\n" +
     "# Academic Free License 3.0\n#\n";
  
@@ -444,7 +444,7 @@ int main(int argc, char **argv){
   fillinc();
 
   ostringstream ost;
-  ost << "evil2-N" << N_out<<"-p"<<ip;
+  ost << "evil3-N" << N_out<<"-p"<<ip;
   for(i=0;i<k.size();++i){
     ost<<"-"<<file_name[i].substr(0,3)<<outN[i]<<"x"<<k[i];
   }

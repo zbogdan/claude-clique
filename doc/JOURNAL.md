@@ -6,14 +6,15 @@
 >
 > | in the journal | in the repository and the report |
 > |---|---|
-> | `mcp`, `mcp.h`, `MCP_CHECK`, `MCP_NAUTY`, executable `mcp` | `cl2`, `cl2.h`, `CL2_CHECK`, `CL2_NAUTY`, executable `cl2` (renamed on publication; the program builds byte-identical; the debug variable `MCP_ESTDBG` kept its name) |
+> | `mcp`, `mcp.h`, `MCP_CHECK`, `MCP_NAUTY`, executable `mcp` | `cl2`, `src/cl2.h`, `CL2_CHECK`, `CL2_NAUTY`, executable `cl2` (renamed on publication; the program builds byte-identical; the debug variable `MCP_ESTDBG` kept its name) |
 > | `mcp-vNN`, `bench/mcp-vNN`, tags `vNN` | development version vNN (not in the repository; available from the author) |
 > | ph1, ph2, ph3, ph4 | the final programs of the four phases: v3, v9, v26, v35 = cl2 |
 > | `sor`, `sor.out`, `sorlm`, `sor-lowmem` | the author's solver *k*clique-seq (2018), and its low-memory build |
 > | `clisat-o1`, `clisat-o2` | CliSAT with the DEG and the COLOR initial order |
 > | `evil-big`, EVIL v0.9 | the EVIL instances of the author's original construction |
 > | the user, the commissioner | the author, Bogdán Zaválnij |
-> | paths under `bench/`, `doc/`, `/workspace/...`; logs, result tables, job lists | the working directory of the study, not part of the repository; available from the author on request |
+> | source files `main.cpp`, `search.cpp`, ... | `src/main.cpp`, `src/search.cpp`, ... |
+> | paths under `bench/`, `doc/*.tex`, `/workspace/...`; logs, result tables, job lists | the working directory of the study, not part of the repository; available from the author on request |
 >
 > The journal continued after the freeze (final measurements, test suite, report); that part is not published, its
 > results are in the technical report.

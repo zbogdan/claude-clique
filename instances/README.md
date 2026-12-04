@@ -1,14 +1,15 @@
 # The test suite: 280 instances
 
 The instances of the technical report's test suite (116 of the evaluation set, 164 of the held-out set), one zip per
-family. `../INSTANCES.md` lists every instance with its set, family, origin and clique number; the report
-(`../doc/`) describes the suite and the rules that formed it.
+family. `INSTANCES.md` lists every instance with its set, family, origin and clique number, `results.csv` the
+results of all solvers on every instance (best time and search-tree size), and `omega.txt` the clique numbers in the
+form `tests/check_solver.py` reads. The report (`../doc/`) describes the suite and the rules that formed it.
 
 | zip | family |
 |---|---|
 | `csp-sat.zip` | CSP and SAT encodings |
 | `symmetric.zip` | symmetric graphs, codes and designs |
-| `evil.zip` | EVIL (version 0.9 and EVIL 2.0) |
+| `evil.zip` | EVIL (the graphs of the evil2 repository, and EVIL 3.0) |
 | `colouring.zip` | colouring encodings |
 | `gnp.zip` | random graphs G(n,p) |
 | `planted-random.zip` | planted and generalised random graphs |

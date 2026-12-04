@@ -1,18 +1,20 @@
-# EVIL 2.0 — generator of hard maximum clique instances
+# EVIL 3.0 — generator of hard maximum clique instances
 
-`evil2.cpp` is the EVIL generator (Extremely-hard and Versatile Instance Library for Clique Search Benchmarks) by
-Bogdán Zaválnij, version 2.0, under the Academic Free License 3.0 (see its header). It is the author's work, not part
-of cl2. Version 2.0 was called 1.2 during the study; the 16 EVIL 2.0 instances of the test suite were made with it
-before the renaming, so their headers say "version: 1.2" (their file names were given the prefix `evil2-` afterwards; version 2.0
-writes it itself).
+`evil3.cpp` is the EVIL generator (Extremely-hard and Versatile Instance Library for Clique Search Benchmarks) by
+Bogdán Zaválnij, version 3.0, under the Academic Free License 3.0 (see its header). It is the author's work, not part
+of cl2. The earlier version and the EVIL graphs made with it are published in the repository
+[zbogdan/evil2](https://github.com/zbogdan/evil2) (generator version 0.9/1.0), hence the number 3.0 for this one.
+Version 3.0 was called 1.2 during the study; the 16 EVIL 3.0 instances of the test suite were made with it before the
+renaming, so their headers say "version: 1.2" (their file names were given the prefix `evil3-` afterwards; version
+3.0 writes it itself).
 
 ```
-g++ -O2 -o evil2 evil2.cpp
-cd components && ../evil2 -g mycielski-4.clq -k 3 -g paley17.clq -k 2
-# -> evil2-N67-p98-myc11x3-pal17x2.clq, omega(E) = 3*2 + 2*3 = 12 (written into the file's header)
+g++ -O2 -o evil3 evil3.cpp
+cd components && ../evil3 -g mycielski-4.clq -k 3 -g paley17.clq -k 2
+# -> evil3-N67-p98-myc11x3-pal17x2.clq, omega(E) = 3*2 + 2*3 = 12 (written into the file's header)
 ```
 
-Usage: `evil2 [-p PP] [-r RR -q Q [-t TT]] -g file.clq -k K [-g file.clq -k K ...]` — probabilities in per cent.
+Usage: `evil3 [-p PP] [-r RR -q Q [-t TT]] -g file.clq -k K [-g file.clq -k K ...]` — probabilities in per cent.
 The output name is built from the first three letters of each input file name and its vertex count, so input files
 must be given without a directory part (run the program in the directory of the inputs). The generator draws its
 random numbers with the clock as seed: every run gives a new instance.
@@ -60,5 +62,6 @@ myc5, myc11, myc23), `chvatal` (chv12), `paley17`, `paley37` (pal17, pal37), `s3
 `keller2`–`keller4` (kel16, kel64, kel171), `monoton-2`–`monoton-6` (mon8 … mon216). `keller5` (kel776) is the
 suite instance of the same name, in `instances/symmetric.zip`.
 
-The 16 EVIL 2.0 instances of the test suite are chv12 ×16, 18, 20, 22; myc11 ×19, 21, 23, 25; pal17 ×10, 11, 12, 13
-(made with `-r 50`); and s3m25 ×8, 9, 10, 11; all with p = 98 %.
+The 16 EVIL 3.0 instances of the test suite are chv12 ×16, 18, 20, 22; myc11 ×19, 21, 23, 25; pal17 ×10, 11, 12, 13;
+and s3m25 ×8, 9, 10, 11. They were made with p = 98 %, t = 95 % and the floor r equal to the edge density of the copied
+graph: 36 % for myc11 and chv12, 50 % for pal17 and s3m25 (technical report, appendix on the test suite).

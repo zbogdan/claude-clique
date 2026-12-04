@@ -28,7 +28,7 @@
 #include <cstring>
 #include <ctime>
 #include <sys/time.h>
-#include "../../bits.h"
+#include "../../src/bits.h"
 
 static int n, W;
 static long long m;

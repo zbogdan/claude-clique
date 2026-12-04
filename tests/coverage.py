@@ -4,7 +4,7 @@
 tests/COVERAGE.md and exits 1 if an option is uncovered."""
 import os, re, sys
 D = os.path.dirname(os.path.abspath(__file__))
-main = open(os.path.join(D, '..', 'main.cpp')).read()
+main = open(os.path.join(D, '..', 'src', 'main.cpp')).read()
 opts = sorted(set(re.findall(r'strcmp\(a, "([^"]+)"\)', main)))
 val = set(re.findall(r'strcmp\(a, "([^"]+)"\) && i \+ 1 < argc', main))
 src = open(os.path.join(D, 'one_case.sh')).read()

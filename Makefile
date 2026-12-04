@@ -1,15 +1,15 @@
-# cl2 (Claude Clique, cl^2) -- maximum clique / k-clique program (development name cl2)
+# cl2 (Claude Clique, cl^2) -- maximum clique / k-clique program; source in src/, nauty (optional) in ext/
 CXX      = g++
 STD      = -std=c++03
 WARN     = -Wall -Wextra -Wno-unused-parameter
 OPT      = -O3 -march=native
-SRC      = main.cpp graph.cpp color.cpp sat.cpp search.cpp heur.cpp preproc.cpp order.cpp sym.cpp partbound.cpp kernel.cpp mis.cpp
+SRC      = $(addprefix src/,main.cpp graph.cpp color.cpp sat.cpp search.cpp heur.cpp preproc.cpp order.cpp sym.cpp partbound.cpp kernel.cpp mis.cpp)
 # optional external package nauty (ext/get-nauty.sh) for symmetry pruning
 ifneq ($(wildcard ext/nauty/nauty.h),)
 NAUTYFLAGS = -DCL2_NAUTY -Iext/nauty
 NAUTYLIBS  = ext/nauty/libnautycore.a
 endif
-HDR      = cl2.h bits.h
+HDR      = src/cl2.h src/bits.h
 
 all: cl2 cl2-dbg tests/brute tests/gen
 

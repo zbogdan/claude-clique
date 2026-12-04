@@ -39,28 +39,28 @@ source collections, so that every graph can be found again; the **origin** colum
 | `ehi-90-315-32` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | racing: colour-sorted order (v8), then partite subtrees (v10) |
 | `ehi-90-315-40` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | colour-improvement stage (v20), partite subtrees (v10) |
 | `ehi-90-315-60` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | racing: colour-sorted order (v8), then partite subtrees (v10) |
-| `evil-N138-p98-myc23x6` | evaluation | EVIL | EVIL 0.9: 6 copies of myc23 | 12 | CliSAT repository, evil | partition bound from density 0.8 (v17) |
-| `evil-N150-p98-s3m25x6` | evaluation | EVIL | EVIL 0.9: 6 copies of s3m25 | 24 | CliSAT repository, evil | partition bound (v10) |
-| `evil-N154-p98-myc11x14` | evaluation | EVIL | EVIL 0.9: 14 copies of myc11 | 28 | CliSAT repository, evil | partition bound (v10) |
-| `evil-N180-p98-chv12x15` | evaluation | EVIL | EVIL 0.9: 15 copies of chv12 | 30 | CliSAT repository, evil | partition bound (v10) |
-| `evil-N184-p98-myc23x8` | evaluation | EVIL | EVIL 0.9: 8 copies of myc23 | 16 | CliSAT repository, evil | partition bound from density 0.8 (v17) |
-| `evil-N200-p98-s3m25x8` | evaluation | EVIL | EVIL 0.9: 8 copies of s3m25 | 32 | CliSAT repository, evil | partition bound (v10) |
-| `evil-N230-p98-myc23x10` | evaluation | EVIL | EVIL 0.9: 10 copies of myc23 | 20 | CliSAT repository, evil | partition bound (v10) |
-| `evil-N330-p98-myc11x30` | evaluation | EVIL | EVIL 0.9: 30 copies of myc11 | 60 | evil-big (provided) | partition bound (v10) |
-| `evil-N345-p98-myc23x15` | evaluation | EVIL | EVIL 0.9: 15 copies of myc23 | 30 | evil-big (provided) | partition bound (v10) |
-| `evil-N360-p98-chv12x30` | evaluation | EVIL | EVIL 0.9: 30 copies of chv12 | 60 | evil-big (provided) | partition bound (v10) |
-| `evil-N375-p98-s3m25x15` | evaluation | EVIL | EVIL 0.9: 15 copies of s3m25 | 60 | evil-big (provided) | partition bound (v10) |
-| `evil-N440-p98-myc11x40` | evaluation | EVIL | EVIL 0.9: 40 copies of myc11 | 80 | evil-big (provided) | partition bound (v10) |
-| `evil-N460-p98-myc23x20` | evaluation | EVIL | EVIL 0.9: 20 copies of myc23 | 40 | evil-big (provided) | partition bound (v10) |
-| `evil-N480-p98-chv12x40` | evaluation | EVIL | EVIL 0.9: 40 copies of chv12 | 80 | evil-big (provided) | partition bound (v10) |
-| `evil-N500-p98-s3m25x20` | evaluation | EVIL | EVIL 0.9: 20 copies of s3m25 | 80 | evil-big (provided) | partition bound (v10) |
-| `evil-N550-p98-myc11x50` | evaluation | EVIL | EVIL 0.9: 50 copies of myc11 | 100 | evil-big (provided) | partition bound (v10) |
-| `evil-N575-p98-myc23x25` | evaluation | EVIL | EVIL 0.9: 25 copies of myc23 | 50 | evil-big (provided) | partition bound (v10) |
-| `evil-N625-p98-s3m25x25` | evaluation | EVIL | EVIL 0.9: 25 copies of s3m25 | 100 | evil-big (provided) | partition bound (v10) |
-| `evil-N660-p98-myc11x60` | evaluation | EVIL | EVIL 0.9: 60 copies of myc11 | 120 | evil-big (provided) | partition bound with refinement (v10) |
-| `evil-N690-p98-myc23x30` | evaluation | EVIL | EVIL 0.9: 30 copies of myc23 | 60 | evil-big (provided) | partition bound (v10) |
-| `evil-N720-p98-chv12x60` | evaluation | EVIL | EVIL 0.9: 60 copies of chv12 | 120 | evil-big (provided) | partition bound (v10) |
-| `evil-N750-p98-s3m25x30` | evaluation | EVIL | EVIL 0.9: 30 copies of s3m25 | 120 | evil-big (provided) | partition bound (v10) and partition local search (v19) |
+| `evil-N138-p98-myc23x6` | evaluation | EVIL | EVIL (evil2 repository): 6 copies of myc23 | 12 | CliSAT repository, evil | partition bound from density 0.8 (v17) |
+| `evil-N150-p98-s3m25x6` | evaluation | EVIL | EVIL (evil2 repository): 6 copies of s3m25 | 24 | CliSAT repository, evil | partition bound (v10) |
+| `evil-N154-p98-myc11x14` | evaluation | EVIL | EVIL (evil2 repository): 14 copies of myc11 | 28 | CliSAT repository, evil | partition bound (v10) |
+| `evil-N180-p98-chv12x15` | evaluation | EVIL | EVIL (evil2 repository): 15 copies of chv12 | 30 | CliSAT repository, evil | partition bound (v10) |
+| `evil-N184-p98-myc23x8` | evaluation | EVIL | EVIL (evil2 repository): 8 copies of myc23 | 16 | CliSAT repository, evil | partition bound from density 0.8 (v17) |
+| `evil-N200-p98-s3m25x8` | evaluation | EVIL | EVIL (evil2 repository): 8 copies of s3m25 | 32 | CliSAT repository, evil | partition bound (v10) |
+| `evil-N230-p98-myc23x10` | evaluation | EVIL | EVIL (evil2 repository): 10 copies of myc23 | 20 | CliSAT repository, evil | partition bound (v10) |
+| `evil-N330-p98-myc11x30` | evaluation | EVIL | EVIL (evil2 repository): 30 copies of myc11 | 60 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N345-p98-myc23x15` | evaluation | EVIL | EVIL (evil2 repository): 15 copies of myc23 | 30 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N360-p98-chv12x30` | evaluation | EVIL | EVIL (evil2 repository): 30 copies of chv12 | 60 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N375-p98-s3m25x15` | evaluation | EVIL | EVIL (evil2 repository): 15 copies of s3m25 | 60 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N440-p98-myc11x40` | evaluation | EVIL | EVIL (evil2 repository): 40 copies of myc11 | 80 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N460-p98-myc23x20` | evaluation | EVIL | EVIL (evil2 repository): 20 copies of myc23 | 40 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N480-p98-chv12x40` | evaluation | EVIL | EVIL (evil2 repository): 40 copies of chv12 | 80 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N500-p98-s3m25x20` | evaluation | EVIL | EVIL (evil2 repository): 20 copies of s3m25 | 80 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N550-p98-myc11x50` | evaluation | EVIL | EVIL (evil2 repository): 50 copies of myc11 | 100 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N575-p98-myc23x25` | evaluation | EVIL | EVIL (evil2 repository): 25 copies of myc23 | 50 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N625-p98-s3m25x25` | evaluation | EVIL | EVIL (evil2 repository): 25 copies of s3m25 | 100 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N660-p98-myc11x60` | evaluation | EVIL | EVIL (evil2 repository): 60 copies of myc11 | 120 | evil-big (evil2 repository) | partition bound with refinement (v10) |
+| `evil-N690-p98-myc23x30` | evaluation | EVIL | EVIL (evil2 repository): 30 copies of myc23 | 60 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N720-p98-chv12x60` | evaluation | EVIL | EVIL (evil2 repository): 60 copies of chv12 | 120 | evil-big (evil2 repository) | partition bound (v10) |
+| `evil-N750-p98-s3m25x30` | evaluation | EVIL | EVIL (evil2 repository): 30 copies of s3m25 | 120 | evil-big (evil2 repository) | partition bound (v10) and partition local search (v19) |
 | `geometric-50-20-d4-75-52` | evaluation | CSP / SAT | geometric random CSP | 49 | CliSAT repository, geom | unary nogoods of the finder (v33) |
 | `keller5` | evaluation | symmetric / codes / designs | Keller graph | 27 | provided test set | colour-sorted initial order and orbit pruning |
 | `latin_square_10` | evaluation | symmetric / codes / designs | latin square graph | 90 | provided test set | colour-sorted initial order and orbit pruning |
@@ -199,30 +199,30 @@ source collections, so that every graph can be found again; the **origin** colum
 | `ehi-85-297-76` | held-out | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 296 | CliSAT repository, ehi_A |
 | `ehi-90-315-76` | held-out | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B |
 | `ehi-90-315-84` | held-out | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B |
-| `evil-N120-p98-chv12x10` | held-out | EVIL | EVIL 0.9: 10 copies of chv12 | 20 | CliSAT repository, evil |
-| `evil-N121-p98-myc11x11` | held-out | EVIL | EVIL 0.9: 11 copies of myc11 | 22 | CliSAT repository, evil |
-| `evil-N125-p98-s3m25x5` | held-out | EVIL | EVIL 0.9: 5 copies of s3m25 | 20 | CliSAT repository, evil |
-| `evil-N187-p98-myc11x17` | held-out | EVIL | EVIL 0.9: 17 copies of myc11 | 34 | CliSAT repository, evil |
-| `evil-N220-p98-myc11x20` | held-out | EVIL | EVIL 0.9: 20 copies of myc11 | 40 | CliSAT repository, evil |
-| `evil-N240-p98-chv12x20` | held-out | EVIL | EVIL 0.9: 20 copies of chv12 | 40 | CliSAT repository, evil |
-| `evil-N250-p98-s3m25x10` | held-out | EVIL | EVIL 0.9: 10 copies of s3m25 | 40 | CliSAT repository, evil |
-| `evil-N253-p98-myc11x23` | held-out | EVIL | EVIL 0.9: 23 copies of myc11 | 46 | CliSAT repository, evil |
-| `evil2-N170-p98-pal17x10` | held-out | EVIL | EVIL 2.0: 10 copies of pal17 | 30 | EVIL 2.0 (commissioner) |
-| `evil2-N187-p98-pal17x11` | held-out | EVIL | EVIL 2.0: 11 copies of pal17 | 33 | EVIL 2.0 (commissioner) |
-| `evil2-N192-p98-chv12x16` | held-out | EVIL | EVIL 2.0: 16 copies of chv12 | 32 | EVIL 2.0 (commissioner) |
-| `evil2-N200-p98-s3m25x8` | held-out | EVIL | EVIL 2.0: 8 copies of s3m25 | 32 | EVIL 2.0 (commissioner) |
-| `evil2-N204-p98-pal17x12` | held-out | EVIL | EVIL 2.0: 12 copies of pal17 | 36 | EVIL 2.0 (commissioner) |
-| `evil2-N209-p98-myc11x19` | held-out | EVIL | EVIL 2.0: 19 copies of myc11 | 38 | EVIL 2.0 (commissioner) |
-| `evil2-N216-p98-chv12x18` | held-out | EVIL | EVIL 2.0: 18 copies of chv12 | 36 | EVIL 2.0 (commissioner) |
-| `evil2-N221-p98-pal17x13` | held-out | EVIL | EVIL 2.0: 13 copies of pal17 | >= 39 | EVIL 2.0 (commissioner) |
-| `evil2-N225-p98-s3m25x9` | held-out | EVIL | EVIL 2.0: 9 copies of s3m25 | 36 | EVIL 2.0 (commissioner) |
-| `evil2-N231-p98-myc11x21` | held-out | EVIL | EVIL 2.0: 21 copies of myc11 | 42 | EVIL 2.0 (commissioner) |
-| `evil2-N240-p98-chv12x20` | held-out | EVIL | EVIL 2.0: 20 copies of chv12 | 40 | EVIL 2.0 (commissioner) |
-| `evil2-N250-p98-s3m25x10` | held-out | EVIL | EVIL 2.0: 10 copies of s3m25 | 40 | EVIL 2.0 (commissioner) |
-| `evil2-N253-p98-myc11x23` | held-out | EVIL | EVIL 2.0: 23 copies of myc11 | 46 | EVIL 2.0 (commissioner) |
-| `evil2-N264-p98-chv12x22` | held-out | EVIL | EVIL 2.0: 22 copies of chv12 | >= 44 | EVIL 2.0 (commissioner) |
-| `evil2-N275-p98-myc11x25` | held-out | EVIL | EVIL 2.0: 25 copies of myc11 | >= 50 | EVIL 2.0 (commissioner) |
-| `evil2-N275-p98-s3m25x11` | held-out | EVIL | EVIL 2.0: 11 copies of s3m25 | >= 44 | EVIL 2.0 (commissioner) |
+| `evil-N120-p98-chv12x10` | held-out | EVIL | EVIL (evil2 repository): 10 copies of chv12 | 20 | CliSAT repository, evil |
+| `evil-N121-p98-myc11x11` | held-out | EVIL | EVIL (evil2 repository): 11 copies of myc11 | 22 | CliSAT repository, evil |
+| `evil-N125-p98-s3m25x5` | held-out | EVIL | EVIL (evil2 repository): 5 copies of s3m25 | 20 | CliSAT repository, evil |
+| `evil-N187-p98-myc11x17` | held-out | EVIL | EVIL (evil2 repository): 17 copies of myc11 | 34 | CliSAT repository, evil |
+| `evil-N220-p98-myc11x20` | held-out | EVIL | EVIL (evil2 repository): 20 copies of myc11 | 40 | CliSAT repository, evil |
+| `evil-N240-p98-chv12x20` | held-out | EVIL | EVIL (evil2 repository): 20 copies of chv12 | 40 | CliSAT repository, evil |
+| `evil-N250-p98-s3m25x10` | held-out | EVIL | EVIL (evil2 repository): 10 copies of s3m25 | 40 | CliSAT repository, evil |
+| `evil-N253-p98-myc11x23` | held-out | EVIL | EVIL (evil2 repository): 23 copies of myc11 | 46 | CliSAT repository, evil |
+| `evil3-N170-p98-pal17x10` | held-out | EVIL | EVIL 3.0: 10 copies of pal17 | 30 | EVIL 3.0 (author) |
+| `evil3-N187-p98-pal17x11` | held-out | EVIL | EVIL 3.0: 11 copies of pal17 | 33 | EVIL 3.0 (author) |
+| `evil3-N192-p98-chv12x16` | held-out | EVIL | EVIL 3.0: 16 copies of chv12 | 32 | EVIL 3.0 (author) |
+| `evil3-N200-p98-s3m25x8` | held-out | EVIL | EVIL 3.0: 8 copies of s3m25 | 32 | EVIL 3.0 (author) |
+| `evil3-N204-p98-pal17x12` | held-out | EVIL | EVIL 3.0: 12 copies of pal17 | 36 | EVIL 3.0 (author) |
+| `evil3-N209-p98-myc11x19` | held-out | EVIL | EVIL 3.0: 19 copies of myc11 | 38 | EVIL 3.0 (author) |
+| `evil3-N216-p98-chv12x18` | held-out | EVIL | EVIL 3.0: 18 copies of chv12 | 36 | EVIL 3.0 (author) |
+| `evil3-N221-p98-pal17x13` | held-out | EVIL | EVIL 3.0: 13 copies of pal17 | >= 39 | EVIL 3.0 (author) |
+| `evil3-N225-p98-s3m25x9` | held-out | EVIL | EVIL 3.0: 9 copies of s3m25 | 36 | EVIL 3.0 (author) |
+| `evil3-N231-p98-myc11x21` | held-out | EVIL | EVIL 3.0: 21 copies of myc11 | 42 | EVIL 3.0 (author) |
+| `evil3-N240-p98-chv12x20` | held-out | EVIL | EVIL 3.0: 20 copies of chv12 | 40 | EVIL 3.0 (author) |
+| `evil3-N250-p98-s3m25x10` | held-out | EVIL | EVIL 3.0: 10 copies of s3m25 | 40 | EVIL 3.0 (author) |
+| `evil3-N253-p98-myc11x23` | held-out | EVIL | EVIL 3.0: 23 copies of myc11 | 46 | EVIL 3.0 (author) |
+| `evil3-N264-p98-chv12x22` | held-out | EVIL | EVIL 3.0: 22 copies of chv12 | >= 44 | EVIL 3.0 (author) |
+| `evil3-N275-p98-myc11x25` | held-out | EVIL | EVIL 3.0: 25 copies of myc11 | >= 50 | EVIL 3.0 (author) |
+| `evil3-N275-p98-s3m25x11` | held-out | EVIL | EVIL 3.0: 11 copies of s3m25 | >= 44 | EVIL 3.0 (author) |
 | `games120.col-8c4-col` | held-out | colouring reduction | colouring of games120 with 8 colours as a clique problem, type 4 | 112 | commissioner's collection, col |
 | `games120.col-8c4-col` | held-out | colouring reduction | colouring of games120 with 8 colours as a clique problem, type 4, reduced | 110 | commissioner's collection, col |
 | `hamming10-4` | held-out | symmetric / codes / designs | Hamming code graph (DIMACS) | >= 40 | CliSAT repository, dimacs |
@@ -346,11 +346,11 @@ Measured, but not counted; the reason is given in the set column.
 | `ehi-90-315-56` | held-out set, balance cut of the CSP/SAT family | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B |
 | `ehi-90-315-68` | evaluation set, balance cut of the CSP/SAT family | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B |
 | `ehi-90-315-92` | evaluation set, balance cut of the CSP/SAT family | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B |
-| `evil-N300-p98-myc5x60` | evaluation set, 2 s rule | EVIL | EVIL 0.9: 60 copies of myc5 | 120 | evil-big (provided) |
-| `evil-N400-p98-myc5x80` | evaluation set, evil-big reduced | EVIL | EVIL 0.9: 80 copies of myc5 | 160 | evil-big (provided) |
-| `evil-N500-p98-myc5x100` | evaluation set, evil-big reduced | EVIL | EVIL 0.9: 100 copies of myc5 | 200 | evil-big (provided) |
-| `evil-N600-p98-myc5x120` | evaluation set, evil-big reduced | EVIL | EVIL 0.9: 120 copies of myc5 | 240 | evil-big (provided) |
-| `evil-N700-p98-myc5x140` | evaluation set, evil-big reduced | EVIL | EVIL 0.9: 140 copies of myc5 | 280 | evil-big (provided) |
+| `evil-N300-p98-myc5x60` | evaluation set, 2 s rule | EVIL | EVIL (evil2 repository): 60 copies of myc5 | 120 | evil-big (evil2 repository) |
+| `evil-N400-p98-myc5x80` | evaluation set, evil-big reduced | EVIL | EVIL (evil2 repository): 80 copies of myc5 | 160 | evil-big (evil2 repository) |
+| `evil-N500-p98-myc5x100` | evaluation set, evil-big reduced | EVIL | EVIL (evil2 repository): 100 copies of myc5 | 200 | evil-big (evil2 repository) |
+| `evil-N600-p98-myc5x120` | evaluation set, evil-big reduced | EVIL | EVIL (evil2 repository): 120 copies of myc5 | 240 | evil-big (evil2 repository) |
+| `evil-N700-p98-myc5x140` | evaluation set, evil-big reduced | EVIL | EVIL (evil2 repository): 140 copies of myc5 | 280 | evil-big (evil2 repository) |
 | `gen400_p0.9_55` | evaluation set, 2 s rule | random, planted / generalised | random graph with a planted clique (DIMACS gen) | 55 | CliSAT repository, dimacs |
 | `gen400_p0.9_65` | evaluation set, 2 s rule | random, planted / generalised | random graph with a planted clique (DIMACS gen) | 65 | CliSAT repository, dimacs |
 | `gen400_p0.9_75` | evaluation set, 2 s rule | random, planted / generalised | random graph with a planted clique (DIMACS gen) | 75 | CliSAT repository, dimacs |

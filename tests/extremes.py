@@ -4,7 +4,7 @@ options: 2 s), as the configuration list of a copy of tests/one_case.sh written 
 import os, re, sys
 D = os.path.dirname(os.path.abspath(__file__))
 out = sys.argv[1]; os.makedirs(out, exist_ok=True)
-main = open(os.path.join(D, '..', 'main.cpp')).read()
+main = open(os.path.join(D, '..', 'src', 'main.cpp')).read()
 opts = sorted(set(re.findall(r'strcmp\(a, "([^"]+)"\) && i \+ 1 < argc', main)))
 skip = {'-k', '-t', '-o', '-p', '--map', '--dump-nodes', '--iso-stat', '--order'}
 timelike = {'--htime', '--lstime', '--ils', '--tabucol', '--ortho-time', '--race', '--race-pre', '--race-mis', '--order-mis',

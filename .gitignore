@@ -4,11 +4,11 @@
 /tests/brute
 /tests/gen
 /tools/bhl/bhl
-/evil2/evil2
-# nauty, fetched and built by ext/get-nauty.sh
-/ext/dl/
-/ext/nauty/
+/tools/evil3/evil3
 /instances/translator/asc2bin
 /instances/translator/bin2asc
 /instances/translator/showpreamble
+# nauty, fetched and built by ext/get-nauty.sh
+/ext/dl/
+/ext/nauty/
 __pycache__/

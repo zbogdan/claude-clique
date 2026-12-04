@@ -5,7 +5,7 @@ The program, the experiments and the documentation were produced by Claude, an A
 Anthropic (Opus 5.5), under the direction of the author.  Claude Clique is not an Anthropic product.
 
 The source code is licensed under the Apache License, Version 2.0 (see LICENSE).
-The documentation (the technical report in doc/ and the Markdown files) and results.csv are licensed
+The documentation (the technical report in doc/ and the Markdown files) and instances/results.csv are licensed
 under the Creative Commons Attribution 4.0 International licence (CC BY 4.0,
 https://creativecommons.org/licenses/by/4.0/).
 
@@ -13,12 +13,12 @@ Third-party and separately licensed parts:
 
 - nauty is not contained in this repository.  ext/get-nauty.sh downloads nauty 2.8.9
   (B. McKay, A. Piperno; Apache License 2.0) and builds only its core automorphism routines.
-- evil2/: the EVIL 2.0 generator by Bogdan Zaválnij, under the Academic Free License 3.0 (see the
-  header of evil2/evil2.cpp); its input graphs in evil2/components/ are standard graphs (Mycielski,
+- tools/evil3/: the EVIL 3.0 generator by Bogdan Zaválnij, under the Academic Free License 3.0 (see
+  the header of tools/evil3/evil3.cpp); its input graphs in tools/evil3/components/ are standard graphs (Mycielski,
   Chvátal, Paley, Keller, monotonic matrices).
 - instances/translator/: the DIMACS translator between the text and the binary graph format
   (T. Badics, 1993; https://archive.dimacs.rutgers.edu/archive/pub/challenge/graph/translators/),
   with two fixes described in instances/README.md.
 - instances/: the graphs of the test suite come from public benchmark collections (DIMACS, the
   CliSAT repository, CSPLib/misclib, the PACE 2019 challenge, the author's EVIL and colouring
-  encodings); INSTANCES.md names the source of every graph.
+  encodings); instances/INSTANCES.md names the source of every graph.
