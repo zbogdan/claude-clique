@@ -142,10 +142,10 @@ source collections, so that every graph can be found again; the **origin** colum
 |---|---|---|---|---|---|
 | `1-FullIns_3.col-3c4-col` | held-out | colouring reduction | colouring of 1-FullIns_3 with 3 colours as a clique problem, type 4 | 25 | commissioner's collection, col |
 | `1-FullIns_4.col-4c4-col` | held-out | colouring reduction | colouring of 1-FullIns_4 with 4 colours as a clique problem, type 4 | 89 | commissioner's collection, col |
-| `1-FullIns_5.col-5c4-col` | held-out | colouring reduction | colouring of 1-FullIns_5 with 5 colours as a clique problem, type 4, reduced | 63 | commissioner's collection, col |
+| `1-FullIns_5.col-5c4-col.clqx` | held-out | colouring reduction | colouring of 1-FullIns_5 with 5 colours as a clique problem, type 4, reduced | 63 | commissioner's collection, col |
 | `1-Insertions_4.col-4c4-col` | held-out | colouring reduction | colouring of 1-Insertions_4 with 4 colours as a clique problem, type 4 | 66 | commissioner's collection, col |
-| `1-Insertions_4.col-4c4-col` | held-out | colouring reduction | colouring of 1-Insertions_4 with 4 colours as a clique problem, type 4, reduced | 34 | commissioner's collection, col |
-| `1-Insertions_5.col-5c4-col` | held-out | colouring reduction | colouring of 1-Insertions_5 with 5 colours as a clique problem, type 4, reduced | >= 124 | commissioner's collection, col |
+| `1-Insertions_4.col-4c4-col.clqx` | held-out | colouring reduction | colouring of 1-Insertions_4 with 4 colours as a clique problem, type 4, reduced | 34 | commissioner's collection, col |
+| `1-Insertions_5.col-5c4-col.clqx` | held-out | colouring reduction | colouring of 1-Insertions_5 with 5 colours as a clique problem, type 4, reduced | >= 124 | commissioner's collection, col |
 | `1dc.1024-c` | held-out | symmetric / codes / designs | error-correcting code graph (OEIS A265032 family 1dc) | >= 94 | commissioner's collection, oeis |
 | `1dc.128-c` | held-out | symmetric / codes / designs | error-correcting code graph (OEIS A265032 family 1dc) | 16 | commissioner's collection, oeis |
 | `1dc.64-c` | held-out | symmetric / codes / designs | error-correcting code graph (OEIS A265032 family 1dc) | 10 | commissioner's collection, oeis |
@@ -157,18 +157,18 @@ source collections, so that every graph can be found again; the **origin** colum
 | `1tc.512-c` | held-out | symmetric / codes / designs | error-correcting code graph (OEIS A265032 family 1tc) | 110 | commissioner's collection, oeis |
 | `1zc.256-c` | held-out | symmetric / codes / designs | error-correcting code graph (OEIS A265032 family 1zc) | 36 | commissioner's collection, oeis |
 | `1zc.512-c` | held-out | symmetric / codes / designs | error-correcting code graph (OEIS A265032 family 1zc) | >= 62 | commissioner's collection, oeis |
-| `2-FullIns_5.col-6c4-col` | held-out | colouring reduction | colouring of 2-FullIns_5 with 6 colours as a clique problem, type 4, reduced | >= 199 | commissioner's collection, col |
+| `2-FullIns_5.col-6c4-col.clqx` | held-out | colouring reduction | colouring of 2-FullIns_5 with 6 colours as a clique problem, type 4, reduced | >= 199 | commissioner's collection, col |
 | `2dc.256-c` | held-out | symmetric / codes / designs | error-correcting code graph (OEIS A265032 family 2dc) | 7 | commissioner's collection, oeis |
 | `3-FullIns_3.col-5c4-col` | held-out | colouring reduction | colouring of 3-FullIns_3 with 5 colours as a clique problem, type 4 | 74 | commissioner's collection, col |
-| `3-FullIns_4.col-6c4-col` | held-out | colouring reduction | colouring of 3-FullIns_4 with 6 colours as a clique problem, type 4, reduced | 50 | commissioner's collection, col |
+| `3-FullIns_4.col-6c4-col.clqx` | held-out | colouring reduction | colouring of 3-FullIns_4 with 6 colours as a clique problem, type 4, reduced | 50 | commissioner's collection, col |
 | `3-Insertions_3.col-3c4-col` | held-out | colouring reduction | colouring of 3-Insertions_3 with 3 colours as a clique problem, type 4 | 54 | commissioner's collection, col |
-| `3-Insertions_4.col-4c4-col` | held-out | colouring reduction | colouring of 3-Insertions_4 with 4 colours as a clique problem, type 4, reduced | >= 217 | commissioner's collection, col |
+| `3-Insertions_4.col-4c4-col.clqx` | held-out | colouring reduction | colouring of 3-Insertions_4 with 4 colours as a clique problem, type 4, reduced | >= 217 | commissioner's collection, col |
 | `4-FullIns_3.col-6c4-col` | held-out | colouring reduction | colouring of 4-FullIns_3 with 6 colours as a clique problem, type 4 | 107 | commissioner's collection, col |
-| `4-FullIns_4.col-7c4-col` | held-out | colouring reduction | colouring of 4-FullIns_4 with 7 colours as a clique problem, type 4, reduced | 89 | commissioner's collection, col |
+| `4-FullIns_4.col-7c4-col.clqx` | held-out | colouring reduction | colouring of 4-FullIns_4 with 7 colours as a clique problem, type 4, reduced | 89 | commissioner's collection, col |
 | `4-Insertions_3.col-3c4-col` | held-out | colouring reduction | colouring of 4-Insertions_3 with 3 colours as a clique problem, type 4 | 77 | commissioner's collection, col |
-| `4-Insertions_4.col-4c4-col` | held-out | colouring reduction | colouring of 4-Insertions_4 with 4 colours as a clique problem, type 4, reduced | >= 381 | commissioner's collection, col |
+| `4-Insertions_4.col-4c4-col.clqx` | held-out | colouring reduction | colouring of 4-Insertions_4 with 4 colours as a clique problem, type 4, reduced | >= 381 | commissioner's collection, col |
 | `5-FullIns_3.col-7c4-col` | held-out | colouring reduction | colouring of 5-FullIns_3 with 7 colours as a clique problem, type 4 | 146 | commissioner's collection, col |
-| `5-FullIns_4.col-8c4-col` | held-out | colouring reduction | colouring of 5-FullIns_4 with 8 colours as a clique problem, type 4, reduced | 130 | commissioner's collection, col |
+| `5-FullIns_4.col-8c4-col.clqx` | held-out | colouring reduction | colouring of 5-FullIns_4 with 8 colours as a clique problem, type 4, reduced | 130 | commissioner's collection, col |
 | `aim-100-1-6-unsat-1` | held-out | CSP / SAT | SAT instance aim, 100 variables, unsatisfiable (SATLIB), as a CSP | 156 | CliSAT repository, aim_A |
 | `aim-100-1-6-unsat-3` | held-out | CSP / SAT | SAT instance aim, 100 variables, unsatisfiable (SATLIB), as a CSP | 151 | CliSAT repository, aim_A |
 | `aim-100-2-0-unsat-2` | held-out | CSP / SAT | SAT instance aim, 100 variables, unsatisfiable (SATLIB), as a CSP | 191 | CliSAT repository, aim_A |
@@ -225,7 +225,7 @@ source collections, so that every graph can be found again; the **origin** colum
 | `evil3-N275-p98-myc11x25` | held-out | EVIL | EVIL 3.0: 25 copies of myc11 | >= 50 | EVIL 3.0 (author) |
 | `evil3-N275-p98-s3m25x11` | held-out | EVIL | EVIL 3.0: 11 copies of s3m25 | >= 44 | EVIL 3.0 (author) |
 | `games120.col-8c4-col` | held-out | colouring reduction | colouring of games120 with 8 colours as a clique problem, type 4 | 112 | commissioner's collection, col |
-| `games120.col-8c4-col` | held-out | colouring reduction | colouring of games120 with 8 colours as a clique problem, type 4, reduced | 110 | commissioner's collection, col |
+| `games120.col-8c4-col.clqx` | held-out | colouring reduction | colouring of games120 with 8 colours as a clique problem, type 4, reduced | 110 | commissioner's collection, col |
 | `hamming10-4` | held-out | symmetric / codes / designs | Hamming code graph (DIMACS) | >= 40 | CliSAT repository, dimacs |
 | `hamming6-4` | held-out | symmetric / codes / designs | Hamming code graph (DIMACS) | 4 | CliSAT repository, dimacs |
 | `huck.col-10c4-col` | held-out | colouring reduction | colouring of huck with 10 colours as a clique problem, type 4 | 63 | commissioner's collection, col |
@@ -260,7 +260,7 @@ source collections, so that every graph can be found again; the **origin** colum
 | `myciel6.col-4c1-col` | held-out | colouring reduction | colouring of myciel6 with 4 colours as a clique problem, type 1 | 89 | colouring encodings, second set (commissioner) |
 | `myciel6.col-4c3-col` | held-out | colouring reduction | colouring of myciel6 with 4 colours as a clique problem, type 3 | 93 | colouring encodings, second set (commissioner) |
 | `myciel6.col-6c4-col` | held-out | colouring reduction | colouring of myciel6 with 6 colours as a clique problem, type 4 | >= 96 | commissioner's collection, col |
-| `myciel6.col-6c4-col` | held-out | colouring reduction | colouring of myciel6 with 6 colours as a clique problem, type 4, reduced | 51 | commissioner's collection, col |
+| `myciel6.col-6c4-col.clqx` | held-out | colouring reduction | colouring of myciel6 with 6 colours as a clique problem, type 4, reduced | 51 | commissioner's collection, col |
 | `myciel7.col-3c1-col` | held-out | colouring reduction | colouring of myciel7 with 3 colours as a clique problem, type 1 | 167 | colouring encodings, second set (commissioner) |
 | `myciel7.col-3c3-col` | held-out | colouring reduction | colouring of myciel7 with 3 colours as a clique problem, type 3 | 170 | colouring encodings, second set (commissioner) |
 | `myciel7.col-4c1-col` | held-out | colouring reduction | colouring of myciel7 with 4 colours as a clique problem, type 1 | 179 | colouring encodings, second set (commissioner) |
@@ -271,8 +271,8 @@ source collections, so that every graph can be found again; the **origin** colum
 | `p_hat700-1` | held-out | random, planted / generalised | generalised random graph (DIMACS p_hat) | 11 | CliSAT repository, dimacs |
 | `qcp-20-187-14_X2` | held-out | CSP / SAT | quasigroup completion, order 20 | 399 | CliSAT repository, lat_B3 |
 | `queen8_8.col-8c4-col` | held-out | colouring reduction | colouring of queen8_8 with 8 colours as a clique problem, type 4 | 54 | commissioner's collection, col |
-| `queen8_8.col-8c4-col` | held-out | colouring reduction | colouring of queen8_8 with 8 colours as a clique problem, type 4, reduced | 54 | commissioner's collection, col |
-| `queen9_9.col-9c4-col` | held-out | colouring reduction | colouring of queen9_9 with 9 colours as a clique problem, type 4, reduced | >= 69 | commissioner's collection, col |
+| `queen8_8.col-8c4-col.clqx` | held-out | colouring reduction | colouring of queen8_8 with 8 colours as a clique problem, type 4, reduced | 54 | commissioner's collection, col |
+| `queen9_9.col-9c4-col.clqx` | held-out | colouring reduction | colouring of queen9_9 with 9 colours as a clique problem, type 4, reduced | >= 69 | commissioner's collection, col |
 | `rand-2-26-26-325-155-0` | held-out | CSP / SAT | random binary CSP, model RB: 26 variables, domain 26 | 25 | CliSAT repository, B |
 | `rand-2-26-26-325-155-6` | held-out | CSP / SAT | random binary CSP, model RB: 26 variables, domain 26 | 25 | CliSAT repository, B |
 | `rand-2-27-27-351-163-8` | held-out | CSP / SAT | random binary CSP, model RB: 27 variables, domain 27 | 26 | CliSAT repository, B |
