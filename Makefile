@@ -8,6 +8,8 @@ SRC      = $(addprefix src/,main.cpp graph.cpp color.cpp sat.cpp search.cpp heur
 ifneq ($(wildcard ext/nauty/nauty.h),)
 NAUTYFLAGS = -DCL2_NAUTY -Iext/nauty
 NAUTYLIBS  = ext/nauty/libnautycore.a
+else
+$(warning *** ext/nauty not found: building cl2 WITHOUT symmetry pruning (correct, but much slower on symmetric graphs). Run 'sh ext/get-nauty.sh' and then 'make -B'. ***)
 endif
 HDR      = src/cl2.h src/bits.h
 

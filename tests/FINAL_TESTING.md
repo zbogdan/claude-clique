@@ -63,3 +63,14 @@ finder nogoods also below "class unused" decisions (the guard is conservative). 
 ## Confirmation with the final binary
 
 bench/cl2-ph4-dbg: plain 100, DENSE 60, COMPL 60, MULTI 40 seeds (all configurations): **0 failures**.
+
+## Addendum, 18 December 2026: word-boundary tests (after the freeze; the program unchanged)
+
+Prompted by an external review: tests/brute handles n <= 64, so the differential harness never exercises bitset rows
+of more than one 64-bit word. tests/boundary.py composes graphs of 63-65, 127-129 and 191-193 vertices from parts of
+at most 64 vertices (tests/gen, all modes but quasigroups; clique numbers by tests/brute) by union (omega = max),
+join (omega = sum) and clique blow-up (omega = t * omega), renumbers them at random, and runs every configuration of
+tests/one_case.sh (max mode = omega, -k omega FOUND, -k omega+1 NONE) on the frozen debug build bench/cl2-ph4-dbg.
+Result (tests/boundary-run-20261218.txt): 72 graphs, 174 configurations, 37 584 runs: **0 failures**, 1 run over the
+120 s cap per run. Two bugs of the new script itself (part sizes above 64) stopped the first attempts before any
+cl2 run; fixed.

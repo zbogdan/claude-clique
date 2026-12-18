@@ -119,32 +119,32 @@ measured when they were introduced, under the version of that time.
 |---|---|---|---|---|
 | `--race T` | 3 | default | v8 | each configuration gets a T-second probe; the learned progress estimate predicts each total, and the best one continues (0: off, the fixed rule decides) |
 | `--race-fork` / `--race-fork-off` | on | default | v24 | probes as forked processes that are stopped and resumed (one runs at a time), so the winner continues without a restart |
-| `--race-part` / `--race-part-off` | on | default | v11 | extra probe: the preferred order without partite subtrees |
+| `--race-part` / `--race-part-off` | on | default | v11 | extra probe: the preferred order without the k-partite search |
 | `--race-mis T` | 2 | default | v23 | extra probe with the sequential-maximum-independent-set order (budget T s; 0: off) |
-| `--race-pscale F` | 2 | default | v12 | predictions of partite probes divided by F (their estimate is biased) |
+| `--race-pscale F` | 2 | default | v12 | predictions of probes with the k-partite search divided by F (their estimate is biased) |
 | `--race-fl` | off | off | v8 | also race the failed-literal setting |
 | `--race-rev` | off | off | v23 | probe the preferred configuration first instead of last |
 | `--race-pre T0` | 0 (off) | off | v24 | short pre-round of all configurations |
 
-## Partite subtrees
+## k-partite search
 
 | option | default | status | version | meaning |
 |---|---|---|---|---|
-| `--partite M` | 2 | default | v10 | partite (transversal) subtrees at nodes whose colouring needs exactly the missing number of classes: 0 off, 1 instead of the MaxSAT step, 2 after it |
-| `--pfl N` | −1 | default | v10 | failed-vertex tests in partite subtrees (−1: all, 0: off) |
+| `--partite M` | 2 | default | v10 | k-partite search at nodes whose colouring needs exactly the missing number of classes: 0 off, 1 instead of the MaxSAT step, 2 after it |
+| `--pfl N` | −1 | default | v10 | failed-vertex tests in the k-partite search (−1: all, 0: off) |
 | `--pflmode M` | 0 | default | v11 | 0 = tests to a fixpoint, 1 = one pass per node, 2 = only at the subtree root |
-| `--pedge L` | 0 (off) | off | v10 | edge colour index (Szabó–Zaválnij 2022, Prop. 3, and with L = 2 Prop. 4) at partite subtree roots |
-| `--pslack S` | 0 (off) | off | v10 | partite subtrees also with up to S spare classes |
-| `--pmatch` / `--pmatch-off` | on | default | v26 | matching propagation with the class families of the input graph in partite subtrees |
-| `--pval` / `--pval-off` | on | default | v14 | value order in partite subtrees: most support first |
+| `--pedge L` | 0 (off) | off | v10 | edge colour index (Szabó–Zaválnij 2022, Prop. 3, and with L = 2 Prop. 4) at k-partite nodes |
+| `--pslack S` | 0 (off) | off | v10 | k-partite search also with up to S spare classes |
+| `--pmatch` / `--pmatch-off` | on | default | v26 | matching propagation with the class families of the input graph in the k-partite search |
+| `--pval` / `--pval-off` | on | default | v14 | value order in the k-partite search: most support first |
 | `--pwdeg` / `--pwdeg-off` | off | off | v14 | dom/wdeg class choice (Boussemart et al. 2004) |
-| `--pold` | off | off | v27 | the old partite engine (before the local layout of v27) |
+| `--pold` | off | off | v27 | the old k-partite search (before the local layout of v27) |
 | `--ppre N` | 2 | default | v30 | arc-consistency sweep before a subtree's local layout: 1 one sweep, 2 to the fixpoint (not at the root) |
 | `--ppre-off` | – | default | v30 | same as `--ppre 0` |
-| `--psparse-off` | on | default | v27 | switch off the sparse-complement mode of the partite engine |
-| `--pstatic` | off | off | v27 | static class order in partite subtrees |
+| `--psparse-off` | on | default | v27 | switch off the sparse-complement mode of the k-partite search |
+| `--pstatic` | off | off | v27 | static class order in the k-partite search |
 | `--ptie` | off | off | v27 | smallest class, ties broken by the highest index |
-| `--pstatic-try N` | 1000 | default | v28 | a root-level partite subtree first tries the static class order for N nodes (0: off) |
+| `--pstatic-try N` | 1000 | default | v28 | a k-partite search at the root first tries the static class order for N nodes (0: off) |
 
 ## Root CSP and finder
 
@@ -157,7 +157,7 @@ measured when they were introduced, under the version of that time.
 | `--csp-slack S` | 2 | default | v26 | after the finder proves "no k-clique", retry k−1, k−2, … down to S unused classes |
 | `--finder-share F` | 0.2 | default | v22 | the finder's budget: max(`--race`, F × time limit); 60 s without a limit (0.1 before v29) |
 | `--finder-extend-off` | on | default | v31 | switch off the extension that gives the next slack step at least the time of the previous proof |
-| `--prestart N` | 50 | default | v22 | finder restarts with Luby run lengths of N partite nodes (0: no restarts) |
+| `--prestart N` | 50 | default | v22 | finder restarts with Luby run lengths of N k-partite nodes (0: no restarts) |
 | `--pgeom G` | 0 (off) | off | v33 | geometric run lengths N·G^(run−1) instead of Luby |
 | `--pnogood` | on | default | v33 | values refuted at the root of a restart run are removed in later runs (unary nogoods) |
 | `--pnogood2` | off | off | v33 | also binary nogoods, as deleted edges in a private copy |

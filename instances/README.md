@@ -1,6 +1,6 @@
 # The test suite: 280 instances
 
-The instances of the technical report's test suite (116 of the evaluation set, 164 of the held-out set), one zip per
+The instances of the technical report's test suite (117 of the evaluation set, 163 of the held-out set), one zip per
 family. `INSTANCES.md` lists every instance with its set, family, origin and clique number, `results.csv` the
 results of all solvers on every instance (best time and search-tree size), and `omega.txt` the clique numbers in the
 form `tests/check_solver.py` reads. The report (`../doc/`) describes the suite and the rules that formed it.

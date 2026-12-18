@@ -103,7 +103,7 @@ johnson-13-6-3.clq,held-out,"symmetric graphs, codes, designs",>=160,,,,,,,,,,,,
 johnson-14-6-3.clq,held-out,"symmetric graphs, codes, designs",>=249,,,,,,,,,,,,
 keller4.clq,held-out,"symmetric graphs, codes, designs",11,2.310,145,0.060,382,0.057,191,0.070,1785,0.050,1785,0.037,5048
 keller5.clq,evaluation,"symmetric graphs, codes, designs",27,6.117,20653,,,28.301,222737,206.480,9903293,208.720,10102851,35.986,7687527
-keller6.clq,held-out,"symmetric graphs, codes, designs",>=59,,,,,,,,,,,,
+keller6.clq,evaluation,"symmetric graphs, codes, designs",>=59,,,,,,,,,,,,
 latin_square_10.clq,evaluation,"symmetric graphs, codes, designs",90,2.129,261,,,2.686,12177,,,,,109.786,7248600
 MANN_a9.clq,held-out,"symmetric graphs, codes, designs",16,2.060,0,0.050,3,0.050,3,0.000,165,0.000,165,0.004,151
 MANN_a27.clq,evaluation,"symmetric graphs, codes, designs",126,3.638,86,0.138,858,0.136,856,0.130,9322,0.250,11991,2034.110,136277662

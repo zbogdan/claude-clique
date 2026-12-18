@@ -1,7 +1,7 @@
 # Test suite of cl2: instance catalogue
 
-The test suite has 280 graphs: 116 in the
-evaluation set and 164 held out (see the technical report, section "The test suite"). File names are kept as in their
+The test suite has 280 graphs: 117 in the
+evaluation set and 163 held out (see the technical report, section "The test suite"). File names are kept as in their
 source collections, so that every graph can be found again; the **origin** column says what the graph is.
 
 - **family**: the classification used in the report (PACE graphs are counted by their origin).
@@ -14,13 +14,13 @@ source collections, so that every graph can be found again; the **origin** colum
   of the technical report (section "Which technique helps which graph"); "search core of phase 1" = colouring bound, MaxSAT
   absorption, re-colouring and compaction, present from the first version.  The held-out graphs have no development history.
 
-## Evaluation set (116)
+## Evaluation set (117)
 
 | graph | set | family | origin | omega | source collection | decisive technique |
 |---|---|---|---|---|---|---|
 | `2dc.1024-c` | evaluation | symmetric / codes / designs | error-correcting code graph (OEIS A265032 family 2dc) | 16 | provided test set | orbit pruning (v4); not reached in the final program (sequential root) |
 | `2dc.2048-c` | evaluation | symmetric / codes / designs | error-correcting code graph (OEIS A265032 family 2dc) | >= 24 | provided test set | none |
-| `aim-100-2-0-unsat-3` | evaluation | CSP / SAT | SAT instance aim, 100 variables, unsatisfiable (SATLIB), as a CSP | 192 | CliSAT repository, aim_A | partite subtrees (v10); later also solved without them |
+| `aim-100-2-0-unsat-3` | evaluation | CSP / SAT | SAT instance aim, 100 variables, unsatisfiable (SATLIB), as a CSP | 192 | CliSAT repository, aim_A | the k-partite search (v10); later also solved without them |
 | `aim-50-2-0-unsat-1` | evaluation | CSP / SAT | SAT instance aim, 50 variables, unsatisfiable (SATLIB), as a CSP | 96 | CliSAT repository, aim_A | racing: colour-sorted order (v8) |
 | `aim-50-2-0-unsat-4` | evaluation | CSP / SAT | SAT instance aim, 50 variables, unsatisfiable (SATLIB), as a CSP | 94 | CliSAT repository, aim_A | racing: colour-sorted order (v8) |
 | `brock400_1` | evaluation | random, planted / generalised | random graph with a hidden clique (DIMACS brock) | 27 | CliSAT repository, dimacs | search core of phase 1 |
@@ -31,14 +31,14 @@ source collections, so that every graph can be found again; the **origin** colum
 | `composed-25-01-25-6` | evaluation | CSP / SAT | composed random CSP | 31 | CliSAT repository, comp | order from sequential maximum independent sets (v23) |
 | `composed-75-01-02-0` | evaluation | CSP / SAT | composed random CSP | 82 | CliSAT repository, comp | racing: colour-sorted order (v8) |
 | `dsjc1000.5` | evaluation | G(n,p) | G(n,p) random graph (DIMACS DSJC) | 15 | CliSAT repository, dimacs | search core of phase 1 (colouring bound, MaxSAT absorption, re-colouring, compaction); nothing later |
-| `ehi-85-297-00` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 296 | CliSAT repository, ehi_A | racing: colour-sorted order (v8), then partite subtrees (v10) |
-| `ehi-85-297-60` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 296 | CliSAT repository, ehi_A | racing: colour-sorted order (v8), then partite subtrees (v10) |
-| `ehi-85-297-68` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 296 | CliSAT repository, ehi_A | racing: colour-sorted order (v8), then partite subtrees (v10) |
-| `ehi-90-315-00` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | racing: colour-sorted order (v8), then partite subtrees (v10) |
-| `ehi-90-315-24` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | racing: colour-sorted order (v8), then partite subtrees (v10) |
-| `ehi-90-315-32` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | racing: colour-sorted order (v8), then partite subtrees (v10) |
-| `ehi-90-315-40` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | colour-improvement stage (v20), partite subtrees (v10) |
-| `ehi-90-315-60` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | racing: colour-sorted order (v8), then partite subtrees (v10) |
+| `ehi-85-297-00` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 296 | CliSAT repository, ehi_A | racing: colour-sorted order (v8), then the k-partite search (v10) |
+| `ehi-85-297-60` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 296 | CliSAT repository, ehi_A | racing: colour-sorted order (v8), then the k-partite search (v10) |
+| `ehi-85-297-68` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 296 | CliSAT repository, ehi_A | racing: colour-sorted order (v8), then the k-partite search (v10) |
+| `ehi-90-315-00` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | racing: colour-sorted order (v8), then the k-partite search (v10) |
+| `ehi-90-315-24` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | racing: colour-sorted order (v8), then the k-partite search (v10) |
+| `ehi-90-315-32` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | racing: colour-sorted order (v8), then the k-partite search (v10) |
+| `ehi-90-315-40` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | colour-improvement stage (v20), the k-partite search (v10) |
+| `ehi-90-315-60` | evaluation | CSP / SAT | CSP benchmark ehi (unsatisfiable) | 314 | CliSAT repository, ehi_B | racing: colour-sorted order (v8), then the k-partite search (v10) |
 | `evil-N138-p98-myc23x6` | evaluation | EVIL | EVIL (evil2 repository): 6 copies of myc23 | 12 | CliSAT repository, evil | partition bound from density 0.8 (v17) |
 | `evil-N150-p98-s3m25x6` | evaluation | EVIL | EVIL (evil2 repository): 6 copies of s3m25 | 24 | CliSAT repository, evil | partition bound (v10) |
 | `evil-N154-p98-myc11x14` | evaluation | EVIL | EVIL (evil2 repository): 14 copies of myc11 | 28 | CliSAT repository, evil | partition bound (v10) |
@@ -63,6 +63,7 @@ source collections, so that every graph can be found again; the **origin** colum
 | `evil-N750-p98-s3m25x30` | evaluation | EVIL | EVIL (evil2 repository): 30 copies of s3m25 | 120 | evil-big (evil2 repository) | partition bound (v10) and partition local search (v19) |
 | `geometric-50-20-d4-75-52` | evaluation | CSP / SAT | geometric random CSP | 49 | CliSAT repository, geom | unary nogoods of the finder (v33) |
 | `keller5` | evaluation | symmetric / codes / designs | Keller graph | 27 | provided test set | colour-sorted initial order and orbit pruning |
+| `keller6` | evaluation | symmetric / codes / designs | Keller graph | >= 59 | provided test set |  |
 | `latin_square_10` | evaluation | symmetric / codes / designs | latin square graph | 90 | provided test set | colour-sorted initial order and orbit pruning |
 | `MANN_a27` | evaluation | symmetric / codes / designs | Steiner triple problem (DIMACS MANN) | 126 | provided test set | search core of phase 1 (MaxSAT absorption, re-colouring) |
 | `MANN_a45` | evaluation | symmetric / codes / designs | Steiner triple problem (DIMACS MANN) | 345 | CliSAT repository, dimacs | search core of phase 1 (MaxSAT absorption, re-colouring) |
@@ -84,13 +85,13 @@ source collections, so that every graph can be found again; the **origin** colum
 | `p_hat700-2` | evaluation | random, planted / generalised | generalised random graph (DIMACS p_hat) | 44 | provided test set | search core of phase 1 |
 | `p_hat700-3` | evaluation | random, planted / generalised | generalised random graph (DIMACS p_hat) | 62 | provided test set | search core of phase 1 + sequential root (v32) |
 | `qcp-15-120-13_X2` | evaluation | CSP / SAT | quasigroup completion, order 15 | 224 | CliSAT repository, lat_A | class families and matching propagation (v26) |
-| `rand-2-23-23-253-131-0` | evaluation | CSP / SAT | random binary CSP, model RB: 23 variables, domain 23 | 22 | CliSAT repository, B | partite subtrees (v10) |
-| `rand-2-24-24-276-139-4` | evaluation | CSP / SAT | random binary CSP, model RB: 24 variables, domain 24 | 23 | CliSAT repository, B | partite subtrees (v10) |
-| `rand-2-25-25-300-147-0` | evaluation | CSP / SAT | random binary CSP, model RB: 25 variables, domain 25 | 24 | CliSAT repository, B | partite subtrees (v10) |
-| `rand-2-30-15-306-230-49` | evaluation | CSP / SAT | random binary CSP, model RB: 30 variables, domain 15 | 29 | CliSAT repository, RB2 | partite subtrees (v10) |
-| `rand-2-40-16-250-035-68` | evaluation | CSP / SAT | random binary CSP, model RB: 40 variables, domain 16 | 39 | CliSAT repository, D_A | partite subtrees (v10) |
-| `rand-2-40-19-443-230-09` | evaluation | CSP / SAT | random binary CSP, model RB: 40 variables, domain 19 | 39 | CliSAT repository, RB2 | partite subtrees (v10) |
-| `rand-2-40-8-753-010-04` | evaluation | CSP / SAT | random binary CSP, model RB: 40 variables, domain 8 | 39 | CliSAT repository, D_A | partite subtrees (v10) |
+| `rand-2-23-23-253-131-0` | evaluation | CSP / SAT | random binary CSP, model RB: 23 variables, domain 23 | 22 | CliSAT repository, B | the k-partite search (v10) |
+| `rand-2-24-24-276-139-4` | evaluation | CSP / SAT | random binary CSP, model RB: 24 variables, domain 24 | 23 | CliSAT repository, B | the k-partite search (v10) |
+| `rand-2-25-25-300-147-0` | evaluation | CSP / SAT | random binary CSP, model RB: 25 variables, domain 25 | 24 | CliSAT repository, B | the k-partite search (v10) |
+| `rand-2-30-15-306-230-49` | evaluation | CSP / SAT | random binary CSP, model RB: 30 variables, domain 15 | 29 | CliSAT repository, RB2 | the k-partite search (v10) |
+| `rand-2-40-16-250-035-68` | evaluation | CSP / SAT | random binary CSP, model RB: 40 variables, domain 16 | 39 | CliSAT repository, D_A | the k-partite search (v10) |
+| `rand-2-40-19-443-230-09` | evaluation | CSP / SAT | random binary CSP, model RB: 40 variables, domain 19 | 39 | CliSAT repository, RB2 | the k-partite search (v10) |
+| `rand-2-40-8-753-010-04` | evaluation | CSP / SAT | random binary CSP, model RB: 40 variables, domain 8 | 39 | CliSAT repository, D_A | the k-partite search (v10) |
 | `rand-n1000-p0.2` | evaluation | G(n,p) | G(n,p) random graph | 7 | provided test set | search core of phase 1 (colouring bound, MaxSAT absorption, re-colouring, compaction); nothing later |
 | `rand-n1000-p0.3` | evaluation | G(n,p) | G(n,p) random graph | 10 | provided test set | search core of phase 1 (colouring bound, MaxSAT absorption, re-colouring, compaction); nothing later |
 | `rand-n1000-p0.4` | evaluation | G(n,p) | G(n,p) random graph | 12 | provided test set | search core of phase 1 (colouring bound, MaxSAT absorption, re-colouring, compaction); nothing later |
@@ -117,7 +118,7 @@ source collections, so that every graph can be found again; the **origin** colum
 | `sanr200_0.9` | evaluation | G(n,p) | G(n,p) random graph (DIMACS sanr) | 42 | provided test set | search core of phase 1 (colouring bound, MaxSAT absorption, re-colouring, compaction); nothing later |
 | `sanr400_0.7` | evaluation | G(n,p) | G(n,p) random graph (DIMACS sanr) | 21 | provided test set | search core of phase 1 (colouring bound, MaxSAT absorption, re-colouring, compaction); nothing later |
 | `vc-exact_016` | evaluation | CSP / SAT | PACE 2019 no. 016: SAT formula as independent set (gario: urqh5x5) | 25 | CliSAT repository, vc | search core of phase 1 (1.6 times faster from phase 2) |
-| `vc-exact_033` | evaluation | CSP / SAT | PACE 2019 no. 033: graph colouring as SAT (SATLIB flat graph flat50-606), SAT to vertex cover | 1685 | CliSAT repository, vc_B2 | complement kernel (v34); before: sparse partite mode (v27) |
+| `vc-exact_033` | evaluation | CSP / SAT | PACE 2019 no. 033: graph colouring as SAT (SATLIB flat graph flat50-606), SAT to vertex cover | 1685 | CliSAT repository, vc_B2 | complement kernel (v34); before: sparse mode of the k-partite search (v27) |
 | `vc-exact_038` | evaluation | real networks | PACE 2019 no. 038: Facebook ego network | 181 | CliSAT repository, vc | complement kernel (v34) |
 | `vc-exact_039` | evaluation | CSP / SAT | PACE 2019 no. 039: graph colouring as SAT (SATLIB flat graph flat75-52), SAT to vertex cover | 2595 | CliSAT repository, vc_B1 | complement kernel (v34) |
 | `vc-exact_041` | evaluation | CSP / SAT | PACE 2019 no. 041: ASP horn backdoor of a random logic program (lp.200.01400.1) | 61 | CliSAT repository, vc | search core of phase 1; later versions add only their start-up |
@@ -135,7 +136,7 @@ source collections, so that every graph can be found again; the **origin** colum
 | `vc-exact_094` | evaluation | CSP / SAT | PACE 2019 no. 094: random 3-SAT, SAT competition 2018 (fla-barthel-400-3), SAT to vertex cover | 2120 | CliSAT repository, vc_B1 | none |
 | `vc-exact_142` | evaluation | CSP / SAT | PACE 2019 no. 142: uniform random 3-SAT (SATLIB uf200-012), SAT to vertex cover | 1060 | CliSAT repository, vc | finder budget 20 % of the limit (v29) |
 
-## Held-out set (164)
+## Held-out set (163)
 
 | graph | set | family | origin | omega | source collection |
 |---|---|---|---|---|---|
@@ -253,7 +254,6 @@ source collections, so that every graph can be found again; the **origin** colum
 | `keller4.clq-5c3-col` | held-out | colouring reduction | colouring of keller4 with 5 colours as a clique problem, type 3 | >= 76 | colouring encodings, second set (commissioner) |
 | `keller4.clq-6c1-col` | held-out | colouring reduction | colouring of keller4 with 6 colours as a clique problem, type 1 | >= 83 | colouring encodings, second set (commissioner) |
 | `keller4.clq-6c3-col` | held-out | colouring reduction | colouring of keller4 with 6 colours as a clique problem, type 3 | >= 88 | colouring encodings, second set (commissioner) |
-| `keller6` | held-out | symmetric / codes / designs | Keller graph | >= 59 | provided test set |
 | `MANN_a9` | held-out | symmetric / codes / designs | Steiner triple problem (DIMACS MANN) | 16 | CliSAT repository, dimacs |
 | `mug88_1.col-3c4-col` | held-out | colouring reduction | colouring of mug88_1 with 3 colours as a clique problem, type 4 | 84 | commissioner's collection, col |
 | `myciel5.col-5c4-col` | held-out | colouring reduction | colouring of myciel5 with 5 colours as a clique problem, type 4 | 47 | commissioner's collection, col |

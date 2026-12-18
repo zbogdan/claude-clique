@@ -1,4 +1,4 @@
-# Claude Clique (cl²) — an exact maximum clique solver
+# Claude Clique (cl²) — an AI-built exact maximum clique solver
 
 **cl2** is an exact solver for the maximum clique problem, with a *k*-clique mode that decides whether a clique of at
 least *k* vertices exists. It is sequential, written in C++ on 64-bit bitsets, and aimed at **hard** instances.
@@ -15,7 +15,7 @@ the results, and how the program was made.
 
 On a test suite of 280 hard instances, cl2 solves 216 within about four hours each; the best reference solver, CliSAT
 with its COLOR order, solves 187, MoMC 174, IncMC2 162, CliSAT with its DEG order 154, and *k*clique-seq 146
-(all single-threaded on the same machine). On the 164 instances collected only after cl2 was frozen and never used in
+(all single-threaded on the same machine). On the 163 instances collected only after cl2 was frozen and never used in
 its development, cl2 solves 108 and CliSAT (COLOR) 100. Details, and where cl2 is weak, in the report.
 
 ## Building
@@ -25,7 +25,9 @@ sh ext/get-nauty.sh      # fetches and builds the core of nauty (symmetry prunin
 make                     # cl2 (optimised), cl2-dbg (sanitizers + proof checker), tests/brute, tests/gen
 ```
 
-Without `ext/nauty` cl2 builds and runs without symmetry pruning. `-march=native` is used for `popcnt`, `tzcnt` and
+Run `get-nauty.sh` **before** `make` (if `make` came first, run `make -B` afterwards): without `ext/nauty`, cl2
+builds and runs correctly but without symmetry pruning, much slower on symmetric graphs; `make` then prints a
+warning and cl2 reports "symmetry unavailable". `-march=native` is used for `popcnt`, `tzcnt` and
 BMI2 `pext`; without BMI2 a portable fallback is used. The only external code is nauty (B. McKay, A. Piperno; Apache
 License 2.0), of which only the core automorphism routines are compiled; the Cliquer code shipped inside the nauty
 package is not compiled or used.
@@ -88,4 +90,6 @@ compared with the brute-force solver in 174 option configurations, with the proo
 The source code is licensed under the [Apache License 2.0](LICENSE); the documentation (the technical report and the
 Markdown files) and `instances/results.csv` under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `tools/evil3/` is under
 the Academic Free License 3.0, the DIMACS translator in `instances/translator/` is the original code of T. Badics
-(1993) with two fixes, and the instances come from the collections named in `instances/INSTANCES.md`. See [`NOTICE`](NOTICE).
+(1993) with two fixes, and the instances come from the collections named in `instances/INSTANCES.md`; the instances
+made for this study (EVIL 3.0, the brick packings, the k-colourable-subgraph encodings) are under CC BY 4.0. nauty
+(Apache License 2.0) is not included: `ext/get-nauty.sh` fetches it. See [`NOTICE`](NOTICE).
