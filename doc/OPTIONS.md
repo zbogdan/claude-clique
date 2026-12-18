@@ -150,7 +150,7 @@ measured when they were introduced, under the version of that time.
 
 | option | default | status | version | meaning |
 |---|---|---|---|---|
-| `--rootcsp R` | 4 | default | v13 | root transversal CSP over R extra colourings with best+1 classes (0: off) |
+| `--rootcsp R` | 4 | default | v13 | root transversal CSP over R extra colourings with best+1 classes (negative: off; 0: without extra colourings) |
 | `--csp-gap G` | 4 | default | v15 | *finder*: if a colouring has k classes with best+1 < k ≤ best + max(G, rel × best), search for a k-clique first |
 | `--csp-gap-rel X` | 0.1 | default | v27 | relative part of the finder gap (built in as 0.05 from v16, an option from v27) |
 | `--csp-gap-off` | – | default | v15 | switch the finder off |
